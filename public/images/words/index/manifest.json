@@ -1,9 +1,9 @@
 {
   "version": 1,
   "total": 100000,
-  "ready": 5897,
-  "pending": 94103,
-  "revision": "7a6a6f450c91a3db",
+  "ready": 5949,
+  "pending": 94051,
+  "revision": "79545f24fdb8d5f4",
   "buckets": {
     "10": {
       "path": "images/words/index/10.json",
@@ -27,8 +27,8 @@
     },
     "14": {
       "path": "images/words/index/14.json",
-      "count": 23,
-      "sha256": "ac638fa7a592203e89cab4314356d7ca11bb91ee2e3762c35bb0c74668318f09"
+      "count": 24,
+      "sha256": "ae5db483c15bc630e406f74358dc8b928e20fa9b21612c6039d04d87268ef5bb"
     },
     "15": {
       "path": "images/words/index/15.json",
@@ -72,8 +72,8 @@
     },
     "23": {
       "path": "images/words/index/23.json",
-      "count": 28,
-      "sha256": "0ee019adcb55afcbd9bc8a64d755d4c5f2964e5db6b9d1887be557096757208c"
+      "count": 29,
+      "sha256": "dbc937f0e051679a8b462cd0ee9fb5c00d2dd322313b2d424cb05b0bca3bb4ec"
     },
     "24": {
       "path": "images/words/index/24.json",
@@ -82,8 +82,8 @@
     },
     "25": {
       "path": "images/words/index/25.json",
-      "count": 18,
-      "sha256": "d5a41d797c062fcd6537b752a6584d2d16d6477b389b311d4c22583147b36efa"
+      "count": 19,
+      "sha256": "0ed0e4ce1f9bb3d51344b001986f5ad9fbe1d9769124eec3d1550e99b48a716b"
     },
     "26": {
       "path": "images/words/index/26.json",
@@ -107,13 +107,13 @@
     },
     "30": {
       "path": "images/words/index/30.json",
-      "count": 21,
-      "sha256": "8f6e7f9ccf93c9464dc8480ede8c26f8babc59861297185db0a92ea9e290453b"
+      "count": 22,
+      "sha256": "d962313cee53f82b90c88ac89e445e7a1bd179be6de209db6ff00e8330206ecc"
     },
     "31": {
       "path": "images/words/index/31.json",
-      "count": 20,
-      "sha256": "4edb6bbd9d92ec0d13afbf2d14d7af1e25b67726277e53ea64387dffae563b80"
+      "count": 21,
+      "sha256": "9c3ec768f6cef1ac6300b5c2d9c75dba383490b68b13bd7bc2bca3dca1748947"
     },
     "32": {
       "path": "images/words/index/32.json",
@@ -127,18 +127,18 @@
     },
     "34": {
       "path": "images/words/index/34.json",
-      "count": 20,
-      "sha256": "65ebd85d374a6864a503a4d56c5c6e7717e9784bb10fb7c97e36f19a6d2ce53a"
+      "count": 21,
+      "sha256": "b3f875d5fffc99467bcef043411ac803403a86a042d7a93c8c1519118cc665ed"
     },
     "35": {
       "path": "images/words/index/35.json",
-      "count": 26,
-      "sha256": "ab85558373311fe571e796645dd64280e1fde9d0e68418a3cfdd2547553eb7f1"
+      "count": 27,
+      "sha256": "2acb1b2e11733d98e5bdca8971b2130d333f71c036c025c36c7dc2263d22c9e7"
     },
     "36": {
       "path": "images/words/index/36.json",
-      "count": 19,
-      "sha256": "cc69400e55f1b5ecb99501b05e981325c13765d83d17e806fd0a1a925cbfb452"
+      "count": 20,
+      "sha256": "dc86bd92452f5f7857f6df408e98a403c7b0354d7b62be23edfdc5198a362642"
     },
     "37": {
       "path": "images/words/index/37.json",
@@ -167,8 +167,8 @@
     },
     "42": {
       "path": "images/words/index/42.json",
-      "count": 26,
-      "sha256": "a9d9edc9e40b9861b10ad236e143304338920481e904d2a3b5f0be1ee40dbcbc"
+      "count": 27,
+      "sha256": "8a891d42c37bab47df0007e450dab4cc9afab9d2bc8a1522a6770b6dae039d30"
     },
     "43": {
       "path": "images/words/index/43.json",
@@ -212,8 +212,8 @@
     },
     "51": {
       "path": "images/words/index/51.json",
-      "count": 22,
-      "sha256": "7b47038706bab5376465dd79ddaa693f94cfbc378142182d2fe950ec86950151"
+      "count": 23,
+      "sha256": "26bd72c05b73bde65cc1480119006b8888c2096d289a8f00196a70a40cf6e365"
     },
     "52": {
       "path": "images/words/index/52.json",
@@ -257,8 +257,8 @@
     },
     "60": {
       "path": "images/words/index/60.json",
-      "count": 18,
-      "sha256": "d155b4b0ef35dd391fb64bb77dafd5ac66d158ac1ad63260fff2e2965e2196d9"
+      "count": 19,
+      "sha256": "0230ce1c847a0664465a06efa9a8be5430c9e68144a3ef069bd509a5f8f5d765"
     },
     "61": {
       "path": "images/words/index/61.json",
@@ -272,8 +272,8 @@
     },
     "63": {
       "path": "images/words/index/63.json",
-      "count": 19,
-      "sha256": "79004bdc94218241f448da269ba449ba05444a19092cc7e9400231a08c733767"
+      "count": 20,
+      "sha256": "e588c7ab99e88c607d627ee4cf94d65f5d8fccefefb09f371d9ae2c6b9085ed1"
     },
     "64": {
       "path": "images/words/index/64.json",
@@ -292,8 +292,8 @@
     },
     "67": {
       "path": "images/words/index/67.json",
-      "count": 25,
-      "sha256": "e185bb3fb3be087e8fb1263e6b156dbb549f7f6258d1d8d200551cb3f580b089"
+      "count": 26,
+      "sha256": "c8609214387b2a360d1727e9dbb64df5877704c0c543ad5b8e2952c9a52f9e8e"
     },
     "68": {
       "path": "images/words/index/68.json",
@@ -337,8 +337,8 @@
     },
     "76": {
       "path": "images/words/index/76.json",
-      "count": 28,
-      "sha256": "c3d8d1d7d4ce43810b6b5cc179b14f4fb94c73169d3c1a9e14f863862f9a6bbf"
+      "count": 29,
+      "sha256": "2f3adb0c56aa9d5c85f97ed591a752d369e984db0d23aedda278cd363e373c6f"
     },
     "77": {
       "path": "images/words/index/77.json",
@@ -347,13 +347,13 @@
     },
     "78": {
       "path": "images/words/index/78.json",
-      "count": 30,
-      "sha256": "17ebc7a60a478bdb9ee64188b89035acc1b5c2bb8b21b21e9cb3d5d1aad13d60"
+      "count": 31,
+      "sha256": "9d04c8ff6bda3c19b8386d5eaa9297fc15c77967a6d3b7e4992f11333c446b94"
     },
     "79": {
       "path": "images/words/index/79.json",
-      "count": 19,
-      "sha256": "e063db4282f720c3c0af09e91ffd1e72eb7ce5abc5087ce81798c0304c03286d"
+      "count": 20,
+      "sha256": "c55d626cc3c6cd3f1cb85ae8edcd0b44f49f47e993a82d095a7013ee0bdea96c"
     },
     "80": {
       "path": "images/words/index/80.json",
@@ -367,8 +367,8 @@
     },
     "82": {
       "path": "images/words/index/82.json",
-      "count": 34,
-      "sha256": "ea61bfeed1856aa79b3b34703e4068627a27ce3c0bb6f19f2bcc67c61eca89cc"
+      "count": 35,
+      "sha256": "d4ab01b94db468e3f3a1f1d121ec44e290e1f53e2e28042ee5d335e2d8328efd"
     },
     "83": {
       "path": "images/words/index/83.json",
@@ -382,8 +382,8 @@
     },
     "85": {
       "path": "images/words/index/85.json",
-      "count": 16,
-      "sha256": "cb4e18fa9b3794ba87f8b642fab0415aa4f5b56f8ef5bcf33930c6126341ed84"
+      "count": 17,
+      "sha256": "348bb7ce0855c76bb3f556ec8139175e88c0ee543858cf7971677cfe0c68038e"
     },
     "86": {
       "path": "images/words/index/86.json",
@@ -397,18 +397,18 @@
     },
     "88": {
       "path": "images/words/index/88.json",
-      "count": 22,
-      "sha256": "bb68c577533b827bd3eef0f590ae60d2f98f1df336562df0a79339d9f0b7fa26"
+      "count": 23,
+      "sha256": "81838acfb5593111e677f4c05ec2815291399123f0cb6166c511c81ed12a0fba"
     },
     "89": {
       "path": "images/words/index/89.json",
-      "count": 23,
-      "sha256": "483e61ce1712d9781e59413019767b4d9b93c9944b69c7364827aea00ae1cd21"
+      "count": 24,
+      "sha256": "4e4be9e361d1c3ded47a4d616087e8101dcea6a1815d978bec55a75f266e55ea"
     },
     "90": {
       "path": "images/words/index/90.json",
-      "count": 21,
-      "sha256": "7b138cde8c6a85c52c3082cd148d77563cccd7d643c3225a9a7bfe65027b9dcb"
+      "count": 22,
+      "sha256": "8bdea8fbdcd26c525a858cd2696191eabcb5bee9cf384849e747a33666f9fa67"
     },
     "91": {
       "path": "images/words/index/91.json",
@@ -457,8 +457,8 @@
     },
     "00": {
       "path": "images/words/index/00.json",
-      "count": 21,
-      "sha256": "b80b44bba87ffb95e60c03cc7c90378adcecdde6aa2880bf165cac1249a01d7d"
+      "count": 22,
+      "sha256": "6854568c192088f4df3a81983bd42d1afce35c1aa48fa92789dc99bca65213a2"
     },
     "01": {
       "path": "images/words/index/01.json",
@@ -467,8 +467,8 @@
     },
     "02": {
       "path": "images/words/index/02.json",
-      "count": 25,
-      "sha256": "fdb79ddd52aa92a3b73c40a3f97e625b28acc2c21fbd6b12f79ac9dfe16b4ea1"
+      "count": 26,
+      "sha256": "11fa6097ebe28a4a2510feea0bd086d7cecfe9e6f2b595c5f0c25475159b7c65"
     },
     "03": {
       "path": "images/words/index/03.json",
@@ -477,8 +477,8 @@
     },
     "04": {
       "path": "images/words/index/04.json",
-      "count": 22,
-      "sha256": "d8349d24ec34857bdb7e792e394f9e8480de10ff9ff1498ce6f5db3a570f18ef"
+      "count": 24,
+      "sha256": "59e21ee1c1bbbb0f68ca40700a9bb37066a7407abad565c0b11663d611c79a5e"
     },
     "05": {
       "path": "images/words/index/05.json",
@@ -517,13 +517,13 @@
     },
     "0c": {
       "path": "images/words/index/0c.json",
-      "count": 23,
-      "sha256": "152164b027a2cb71bbbd5fabe00dcf5e6ef6a1faa4b81505e2b6abf451e32122"
+      "count": 24,
+      "sha256": "7fba246c36437ac1c4657e44b9e5459968e221446933c6a772dedf38d4f3ab98"
     },
     "0d": {
       "path": "images/words/index/0d.json",
-      "count": 24,
-      "sha256": "7cae5a58a87e5ce939a360029d193ce49ba1e8c0c23f29411df0c4983886613c"
+      "count": 25,
+      "sha256": "f70d9314958a18487ee8dafb6ebbca6d8d6c0d91c483f9b7073814a51c3cda9e"
     },
     "0e": {
       "path": "images/words/index/0e.json",
@@ -537,18 +537,18 @@
     },
     "1a": {
       "path": "images/words/index/1a.json",
-      "count": 26,
-      "sha256": "45b6008f9dcae5aedf944728f3dc4abb3f90f0ee07eb557c056065ab246287f1"
+      "count": 27,
+      "sha256": "3e20dfc4fc4dde422d65781851701247720542004e0836d99cb30e1fc1a90288"
     },
     "1b": {
       "path": "images/words/index/1b.json",
-      "count": 26,
-      "sha256": "3c3c62c511e541c84dc56026900b5b86b718d8ae42a83f88c6f2eddef7d08fac"
+      "count": 27,
+      "sha256": "38190e7d93c348b9e64a4aa7d97085639c9a4158973587a07054311fdc911c5b"
     },
     "1c": {
       "path": "images/words/index/1c.json",
-      "count": 22,
-      "sha256": "ec78a015b41e12847f6d1a3a4a78465f19613c8f0478ccec08ac0a34fcab8a17"
+      "count": 23,
+      "sha256": "6ebb3bf08f5d8d9d43ca329a3fe783b6438e361558022946364b266e7046839e"
     },
     "1d": {
       "path": "images/words/index/1d.json",
@@ -637,8 +637,8 @@
     },
     "4c": {
       "path": "images/words/index/4c.json",
-      "count": 25,
-      "sha256": "34e6fc344a731bf607f2910c17ce6ec2b92c283e17c99b483d8f973c2dc60e60"
+      "count": 26,
+      "sha256": "235fd16b1f93a28ac750e8b63423e7e8462f4696c7b87ba5c83388b915f79468"
     },
     "4d": {
       "path": "images/words/index/4d.json",
@@ -647,8 +647,8 @@
     },
     "4e": {
       "path": "images/words/index/4e.json",
-      "count": 25,
-      "sha256": "77ed842257b0e84d9bc2c9dbec71487b4eb68549206ec853f1e27173d6c5cfcd"
+      "count": 26,
+      "sha256": "86a946370a90924bff7db229aeb57a82248c5d0a1d2336b187990049f08bfc51"
     },
     "4f": {
       "path": "images/words/index/4f.json",
@@ -657,8 +657,8 @@
     },
     "5a": {
       "path": "images/words/index/5a.json",
-      "count": 22,
-      "sha256": "d2b3e0fa8a775148ce7e229ccea3f5a5a94e051ea9f23fd2dfe644ef107ecd52"
+      "count": 23,
+      "sha256": "cd87bca45520f407ea7f8764f63aebc35f3edf442f2532db1f545cea30d91735"
     },
     "5b": {
       "path": "images/words/index/5b.json",
@@ -682,13 +682,13 @@
     },
     "5f": {
       "path": "images/words/index/5f.json",
-      "count": 18,
-      "sha256": "41ffdcc7b1d8133663c8dcbe5665f6ae4086c87caa517c6291cf193a40f72c6e"
+      "count": 19,
+      "sha256": "a0599b394803213e19c7951fe0d471468562d89363b7581e80a7ca540d7f852b"
     },
     "6a": {
       "path": "images/words/index/6a.json",
-      "count": 31,
-      "sha256": "4c7f422a6e54ce3c5c9ebad933b3fb442fb4d7d98d5c1215f561bbcd1c3c8465"
+      "count": 32,
+      "sha256": "84ddfd0381ecf9f985e2afe895a69711a7788aecbf1ac42c18a578526f7ff198"
     },
     "6b": {
       "path": "images/words/index/6b.json",
@@ -707,8 +707,8 @@
     },
     "6e": {
       "path": "images/words/index/6e.json",
-      "count": 21,
-      "sha256": "5b248b3164fc47ab9725af687b14f9313692ae0d7cac0fc56c7089ae7937be54"
+      "count": 22,
+      "sha256": "bad6992585d66e56f2197e26d17fa6f34a628e9d16f9f363c232528d4ea67cb1"
     },
     "6f": {
       "path": "images/words/index/6f.json",
@@ -742,8 +742,8 @@
     },
     "7f": {
       "path": "images/words/index/7f.json",
-      "count": 23,
-      "sha256": "d127f96f415567a7aa7d2dad9563069563e615cc015ede29db682aba1db5e843"
+      "count": 24,
+      "sha256": "cf1bcca25c5a9c5158e28994af7f1cb26252f2ef61d1d81eaf1ce4a26b9084e2"
     },
     "8a": {
       "path": "images/words/index/8a.json",
@@ -832,8 +832,8 @@
     },
     "a5": {
       "path": "images/words/index/a5.json",
-      "count": 19,
-      "sha256": "d58025115aadfdb33b67c95135c8c69467ed53149d8e7faf01a2c3538c94805b"
+      "count": 20,
+      "sha256": "8f20862002d99bc37510b62e59d9517ad18e18b0274b5c482ff517666414b404"
     },
     "a6": {
       "path": "images/words/index/a6.json",
@@ -882,8 +882,8 @@
     },
     "af": {
       "path": "images/words/index/af.json",
-      "count": 21,
-      "sha256": "c31b67940b5c2b93dd9ea3f4cb952e1c2970618eba96c9e8a51703687d3488f1"
+      "count": 22,
+      "sha256": "8d3a0534e40422cc83c8a21f8132921a1ccd2b0bc3b42cafb7e1a9bf94172ebd"
     },
     "b0": {
       "path": "images/words/index/b0.json",
@@ -892,8 +892,8 @@
     },
     "b1": {
       "path": "images/words/index/b1.json",
-      "count": 10,
-      "sha256": "38de0c93d9b75c9ee59778148357825b3a7a35ef3340662bc387d91517b0e04d"
+      "count": 11,
+      "sha256": "98b67f9cc8a4a1f72b40ac9f967566f369111e69be189c3f7dff656f08397b0b"
     },
     "b2": {
       "path": "images/words/index/b2.json",
@@ -907,8 +907,8 @@
     },
     "b4": {
       "path": "images/words/index/b4.json",
-      "count": 24,
-      "sha256": "0431e13aad0294ea63db9ab5bfbe429fbc234e2fb92bd7ff25eeeb79b6dcadd7"
+      "count": 25,
+      "sha256": "07f43443f24221df067a41c90c31c0592d2911b018017e012cd851e4d306bb68"
     },
     "b5": {
       "path": "images/words/index/b5.json",
@@ -937,8 +937,8 @@
     },
     "ba": {
       "path": "images/words/index/ba.json",
-      "count": 17,
-      "sha256": "92b4615c2d394620358e9cef9f73d92b5096400af50f97f5e0e13d17f40ee3b9"
+      "count": 19,
+      "sha256": "440961cfe7d2f0489311c8cdf186e36a082a1c67c177ca79ea55dde04d5dab1d"
     },
     "bb": {
       "path": "images/words/index/bb.json",
@@ -957,8 +957,8 @@
     },
     "be": {
       "path": "images/words/index/be.json",
-      "count": 22,
-      "sha256": "7b0ac6e55a02990ebb7413e78962751451a4ced4a9a364ca1b4b474e9958976e"
+      "count": 23,
+      "sha256": "c5b1f62c2a09af5daf91e43f9f7fc647a93ded26a6b4148dcd7307983c616b1b"
     },
     "bf": {
       "path": "images/words/index/bf.json",
@@ -977,8 +977,8 @@
     },
     "c2": {
       "path": "images/words/index/c2.json",
-      "count": 27,
-      "sha256": "a925484c8dab93b8cb117e60902c57a115358edff6541ea895ec6acc43d64cf2"
+      "count": 28,
+      "sha256": "6f6ca72ee00a9bc1aee05515230337ef5f28c9ac2488189737a328b46e3afb76"
     },
     "c3": {
       "path": "images/words/index/c3.json",
@@ -1127,8 +1127,8 @@
     },
     "e0": {
       "path": "images/words/index/e0.json",
-      "count": 21,
-      "sha256": "5a3a478422d2a8d1d5636123480295b779b599ef836c1cf1838503ed8610dfa6"
+      "count": 22,
+      "sha256": "c898db2b8a54a322a1e818273454d7b0c221c396b1b281fb8dd2c20aaae97606"
     },
     "e1": {
       "path": "images/words/index/e1.json",
@@ -1167,8 +1167,8 @@
     },
     "e8": {
       "path": "images/words/index/e8.json",
-      "count": 21,
-      "sha256": "d13d851c8546dd0425613ed4fa459e6768fed1cea984097fb74b7e480f960a77"
+      "count": 22,
+      "sha256": "2a10c371122f610c28e2e6d24342690658c2fd9c5b4a3311e436de6bb12a8aa5"
     },
     "e9": {
       "path": "images/words/index/e9.json",
@@ -1217,8 +1217,8 @@
     },
     "f2": {
       "path": "images/words/index/f2.json",
-      "count": 28,
-      "sha256": "1b03c3e08a4e1f9088cfc7731e9154e2a310b4a43b45a928a721aa6d68c4a44f"
+      "count": 29,
+      "sha256": "fac379523cecd6bfd880b571e5f1620c5bffafba320f781fb2440770505a7807"
     },
     "f3": {
       "path": "images/words/index/f3.json",
@@ -1227,13 +1227,13 @@
     },
     "f4": {
       "path": "images/words/index/f4.json",
-      "count": 20,
-      "sha256": "579d1d038aa797f7a861fb900291fab01494d631bfed8b0476b8137be898ba78"
+      "count": 21,
+      "sha256": "b8cb3b189a9a6246ba5d92632641e0dd151dba92171c0f6a988c2ff487481682"
     },
     "f5": {
       "path": "images/words/index/f5.json",
-      "count": 23,
-      "sha256": "0a0d6a95bb9409325e06723d5f775b971d0cf8f1a1532b41596b39a725b968e1"
+      "count": 24,
+      "sha256": "04bd509a58810dae5f22a46062afbd06f0485630a8098911de63523e6b00ae88"
     },
     "f6": {
       "path": "images/words/index/f6.json",
@@ -1242,8 +1242,8 @@
     },
     "f7": {
       "path": "images/words/index/f7.json",
-      "count": 23,
-      "sha256": "3c0e724b1260fcfa2f97c8ae2e8a61b204bf6d00e8e8af31fb12b80afb9a3c8e"
+      "count": 24,
+      "sha256": "f64c176ec69e65f1a9978f997dde509b8071b6461d90709a46dc9fa6a89b8301"
     },
     "f8": {
       "path": "images/words/index/f8.json",
@@ -1252,8 +1252,8 @@
     },
     "f9": {
       "path": "images/words/index/f9.json",
-      "count": 19,
-      "sha256": "1b2a28dfd3fea2f243f5fabc88a8b0d5e1f8d156b250a88e5b6fe7013d32053c"
+      "count": 20,
+      "sha256": "d1d946269b94c2a88350725045d8ebbe9f41e3d9651423ec3a2b98890998d645"
     },
     "fa": {
       "path": "images/words/index/fa.json",
