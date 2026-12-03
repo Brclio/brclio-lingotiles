@@ -1,0 +1,3361 @@
+{
+  "mode": "built-in image_gen",
+  "tool": "image_gen",
+  "batchId": "20261203-041005",
+  "status": "closed_sense_review_only",
+  "assets": [],
+  "candidates": [],
+  "senseHolds": [
+    {
+      "senseId": "186fc5c6113da1f0de2319019fbe828380401b5e1834919daff1f930ffc87dc0",
+      "word": "natural",
+      "pos": "n.",
+      "meaning": "白痴",
+      "stageId": "junior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d0f5e24404bbaae074114fe5f60ad4423f5de365a26d755dc61eef5ff0358f4c",
+      "word": "henry",
+      "pos": "n.",
+      "meaning": "亨利",
+      "stageId": "junior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "67360977c4d3c1535c6cb27ca2dc0811dfad237f5610f0d9dd6b4b426565dae8",
+      "word": "northern",
+      "pos": "n.",
+      "meaning": "北方人",
+      "stageId": "junior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c3f3c58e2e745f97be9a61ddc893e34e0231077cd3429db4aaad279f5dbcc979",
+      "word": "weekday",
+      "pos": "n.",
+      "meaning": "周日",
+      "stageId": "junior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "01e981e127ba5ed670128bb2224f29aadeafea7e35b2de0a178a07a2cfb8f30e",
+      "word": "cent",
+      "pos": "n.",
+      "meaning": "分",
+      "stageId": "junior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "452839d6f6ce7c93a59ef6c8ebf0ccfd360984399471404c3f643dd861fd1af2",
+      "word": "kilo",
+      "pos": "n.",
+      "meaning": "千",
+      "stageId": "junior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d58a59ea4a14e02915deccc908c31d443b55b6cc5cd3b66ccdfca7ea9a88bed5",
+      "word": "presidential",
+      "pos": "adj.",
+      "meaning": "总统制的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f0c237e1f808c95a082ec70b8871f2c751a704561b744b30ecf46f572eef3922",
+      "word": "gender",
+      "pos": "n.",
+      "meaning": "性",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8b6e6b794b793cb051f3fc645bd425fc678cda145015590f9599d879def95db7",
+      "word": "meanwhile",
+      "pos": "n.",
+      "meaning": "其时",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "24e32f84aaab4d0348c9568fe6361ce7f97864eca845a693c0fad7da68a6f3cb",
+      "word": "clause",
+      "pos": "n.",
+      "meaning": "子句",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9882d1503a0ade7c1a5ae77eac8e9e3bd6320ab9b9b0a195dc62ffe13c6e726d",
+      "word": "unfortunately",
+      "pos": "adv.",
+      "meaning": "恐怕",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "fe99215437b656446e118f2d2a7de97c2a570c78d6e009575e5135ebd956311a",
+      "word": "constant",
+      "pos": "n.",
+      "meaning": "常数",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1da1d21b669746c8693c1b9f258bad979efe1e65d868500f2ae60c61e184f455",
+      "word": "parish",
+      "pos": "n.",
+      "meaning": "教区",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "bf24f923cb4c0e7b802facde4b17d13f992db2b6f41272da164c78a7cde6fcad",
+      "word": "abortion",
+      "pos": "n.",
+      "meaning": "流产",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a7353d2c0db01f78f9bd262c3e4839f8d534ea85112f938be15070c148637742",
+      "word": "typically",
+      "pos": "adv.",
+      "meaning": "代表性地",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2009ac95d6452982ea16fd3c4fc291a8e4135f5416c0bba15d3a39038e0fa897",
+      "word": "councillor",
+      "pos": "n.",
+      "meaning": "地方议会成员",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4a4199f034a810ff103341129d240d1fa4c045750769d14a6f43e9827485eafc",
+      "word": "fundamental",
+      "pos": "n.",
+      "meaning": "基本原理",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "367fb6da9bca400db4dfcc5719358463effd940f29782040703bd320677f7f49",
+      "word": "sharp",
+      "pos": "n.",
+      "meaning": "半升音调",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a6fdd65c1fbc3eed0ce0ed0f419fb83a524932411a2bebf867d095ccee3c7b37",
+      "word": "phrase",
+      "pos": "n.",
+      "meaning": "惯用语",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f18fcac5c7d65a43a3c7fd44d8fd266135b0c0361cd7a7b954f76b3dde5cf92d",
+      "word": "prosecutor",
+      "pos": "n.",
+      "meaning": "实行者",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ac018fbfb1b816261ebe8918a84fc1552b88b84fdccb8e4b63a5710d34473139",
+      "word": "communist",
+      "pos": "n.",
+      "meaning": "共产主义者",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2899cca73d7cfec9017282dc8ed6315eb7d092bebf957e9bfe1764d2ee6a72d6",
+      "word": "congressional",
+      "pos": "adj.",
+      "meaning": "会议的",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ad854c9057d389342c0427a15ad12ba8138a2e9a39f1e654087018cb16817261",
+      "word": "digital",
+      "pos": "adj.",
+      "meaning": "数字显示的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "560e993a4c592391bd7042331989eb3afce541a043461a21115f710d2364503b",
+      "word": "taylor",
+      "pos": "n.",
+      "meaning": "泰勒",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "927e156fd1ce506f289257327c228944be8b88ce38d605b29982f7020cf7bfe6",
+      "word": "statutory",
+      "pos": "adj.",
+      "meaning": "法令的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "37b183da8e67351750c5a2c4677d6237faf271486a7db2151f5599ad784e1dee",
+      "word": "chancellor",
+      "pos": "n.",
+      "meaning": "大臣",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f3522ba6ed8680e484ddcd7dd90599ca8199dc13fa08d7202379475ba07fcb52",
+      "word": "absolute",
+      "pos": "adj.",
+      "meaning": "绝对的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7d6c6695aee287aacab628cd730952d25b632f27a62a611933c4be134ce479d3",
+      "word": "register",
+      "pos": "n.",
+      "meaning": "寄存器",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "da2614565c7f454a8f9ee539f39251e356aff2197fce772d2446667a30faccfa",
+      "word": "buck",
+      "pos": "n.",
+      "meaning": "元",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "71c195e1eeedd800eccdc7def3cb4d6e24ea511f36fc1523796d7cb4cc386659",
+      "word": "paragraph",
+      "pos": "n.",
+      "meaning": "段落",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "cb5bb985e5e7c03d2399b6354a962336964b4c846d82c2d85e36ac0bde9ce019",
+      "word": "essay",
+      "pos": "n.",
+      "meaning": "随笔",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c05d73aacf9dc32137bc438dfe8d82be758dd2ea3525acdbdd237bca6df1014b",
+      "word": "socialist",
+      "pos": "n.",
+      "meaning": "社会主义者",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e9eef4bf65dc1738d43ebea044b38d1340a84c312cdde106ee8cc3cd87e9c5ff",
+      "word": "activist",
+      "pos": "n.",
+      "meaning": "激进主义分子",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d4c20da74b5019f3ff3cd4bd078bf3911e64f7050488235527d93580c3eb87c1",
+      "word": "terrorism",
+      "pos": "n.",
+      "meaning": "恐怖主义",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8f69f14b9a5ae44a1dae4770ff729ad71a026b981b0da04eb77b45f09d127d7e",
+      "word": "constitutional",
+      "pos": "adj.",
+      "meaning": "宪法的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b6034a8df8066d8d507acab001bc3d091f4a0eb52897ee557d649b47b6434e62",
+      "word": "related",
+      "pos": "adj.",
+      "meaning": "讲述的",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ac81119b9cb309f2e1aa1c27e3b6ad5f5cf5d7c43c09eb45f17bee6841ec46d3",
+      "word": "potentially",
+      "pos": "adv.",
+      "meaning": "可能地",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e0ea3e08afe00c29942ac3b6deabe317f54c3d96999b2b46b426f5abe21ca132",
+      "word": "politically",
+      "pos": "adv.",
+      "meaning": "政治上",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6b9925789d5d253718555261fa96914ae9b793ee93e1b0850e394d9c54ea68d7",
+      "word": "kong",
+      "pos": "n.",
+      "meaning": "含锡砾石下的无矿基岩",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "bbfce5047d05964fb25a02e7fb6f1cb193c6a7d044026d3256abc83a2c97a95b",
+      "word": "hong",
+      "pos": "n.",
+      "meaning": "行",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "774b091df56a092b68fc17ca0c323b9f9c9a21e3d3bb8bd253e8707a95b06114",
+      "word": "regardless",
+      "pos": "adj.",
+      "meaning": "不管",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a6dc69d13fd3a1871487f9ded842bfa2203946e1a0b671d141d60cf05d0d4a7e",
+      "word": "zealand",
+      "pos": "n.",
+      "meaning": "西兰岛",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5bbdcc2595c35a62a8b789ce96b445f8a40364ed1e2724a7cf215b3fee58f716",
+      "word": "prosecution",
+      "pos": "n.",
+      "meaning": "执行",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "20b59e8b44e0534e6b3516c3452146968c515e1a9568943b9486e914d6115523",
+      "word": "meter",
+      "pos": "n.",
+      "meaning": "米",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1f3fcc32ad782c1f1c86301eb3caca26e15692caf1526ae2c4de3ac918682c5e",
+      "word": "norman",
+      "pos": "adj.",
+      "meaning": "诺曼第语的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ca2da0f5fcd6432f90561acb429a26e5c699503c5b2b3b74cf07dcdce59ea4e9",
+      "word": "impress",
+      "pos": "n.",
+      "meaning": "印象",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "85d4cd2567a24f85d891e8676f9c9de8c46aa7c72a97f64d4c2720aed70c21fb",
+      "word": "dividend",
+      "pos": "n.",
+      "meaning": "被除数",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0f76a6ff58bf42b40dba68f881676f5a9748bd85c0377b5f7586dc9d603e3cd0",
+      "word": "cholesterol",
+      "pos": "n.",
+      "meaning": "胆固醇",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7e090e0ad7ce776907e53fc16f058bc3c095f26f356a7ec7ee761f61778cb06e",
+      "word": "earl",
+      "pos": "n.",
+      "meaning": "伯爵",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "46d63d8c5c074e60171c6f7b45328753e91c85bd628535ed2608363521c33dc1",
+      "word": "gary",
+      "pos": "n.",
+      "meaning": "盖理",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ac7759a315355ae0d28340580339a3ee35e53fb74368e28ef4b3a518dac0f384",
+      "word": "wherever",
+      "pos": "adv.",
+      "meaning": "无论哪里",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "173a603f9f6b9148e87dd48bfc011d366b2c39f2a6153be78930742e828921a9",
+      "word": "mortality",
+      "pos": "n.",
+      "meaning": "必死的命运",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c77548dd1909ff03efb91d15f0b44fcecfc42afcfaee3539da3b68436ed1070d",
+      "word": "federation",
+      "pos": "n.",
+      "meaning": "联邦",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b5ee9d535af68f081f9d50de90824b3b2bc02371a73062567a7f24747d2a01dc",
+      "word": "acre",
+      "pos": "n.",
+      "meaning": "英亩",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f1783eca45dfeb1ecde875ff4e938d3c0c4db95f5688558bda1ac67bfd84cb1f",
+      "word": "electoral",
+      "pos": "adj.",
+      "meaning": "选举人的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a01a0820777b9c2d094f7dc258d16a058753007b4fbe195916e0011ecf97dfce",
+      "word": "tonne",
+      "pos": "n.",
+      "meaning": "吨",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "85b9f7d026a8be8008c26995ca26903dc1dedca72698c63f1f19a59331df2e51",
+      "word": "superb",
+      "pos": "adj.",
+      "meaning": "极度的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e3d591cec3abc8417834c6937177492aadafb5e8a418cd4bd2e2ca6a1ff9e72f",
+      "word": "russell",
+      "pos": "n.",
+      "meaning": "拉塞尔",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e912454f739a36f4e2b16e0e139733f48f670af4678ddf5a8518447e987e5f3a",
+      "word": "sponsor",
+      "pos": "n.",
+      "meaning": "保证人",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "205d36e62863ec88435d425d2114d07742de63bd85402db20500f9d4e9a59c42",
+      "word": "jurisdiction",
+      "pos": "n.",
+      "meaning": "司法权",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "124961e13e70383e3371d8b38decb19bf401c4fca7176b3bd382cad7c90fa6c9",
+      "word": "eighteenth",
+      "pos": "num.",
+      "meaning": "第十八",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "de78f92e402ea11d5d0a962fd2f5bcf364eed91ff1b31881edb8b1ee6b960807",
+      "word": "southwest",
+      "pos": "n.",
+      "meaning": "西南",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "775b5bf16493e2f490f512123b5c70c7b9ca6502b8c4e76a42d70fd0c4433428",
+      "word": "sussex",
+      "pos": "n.",
+      "meaning": "苏塞克斯",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e20c29ead6fb6d8c9c6e4fdb464b8dbd93dde4d4661dd698e1f8942d87abbf3b",
+      "word": "re",
+      "pos": "prep.",
+      "meaning": "关于",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "143f1e1f39273e6af6c6bc8ebac6fa2514e00db65b280db511fc78edebb79307",
+      "word": "fiscal",
+      "pos": "adj.",
+      "meaning": "财政的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d3f3c89a9b1d9154b30a6869167a35d2239bec0a0ddc18c7fca8b9e3e6194272",
+      "word": "ross",
+      "pos": "n.",
+      "meaning": "罗丝",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3e80e75405a9fe8e3c6cf7d96442faf9ed0e7e4226dbac4015c97b41d1aec891",
+      "word": "bastard",
+      "pos": "n.",
+      "meaning": "私生子",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7800f89a181dc5d1784f4bca0a43faff16774546aad4e0cc440d1ac1cfc963dd",
+      "word": "hitler",
+      "pos": "n.",
+      "meaning": "希特勒",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2d008d8ce8ba66ca021efab5f034715ab183c0aa7611707b971c39e34e9d9b84",
+      "word": "pro",
+      "pos": "adv.",
+      "meaning": "正面地",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e1f794fe52e05a0693c09a83b3cab913b76d1d0224b075c67d0fd732d8b9b7d6",
+      "word": "matrix",
+      "pos": "n.",
+      "meaning": "母体",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "67ffaa6ea1a86ebe0ac1e64840647eadf594e58b1ab759286be14cf5b3909689",
+      "word": "impressed",
+      "pos": "adj.",
+      "meaning": "外加的",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "26ee301c668ba84c9d6cdcc3973a83bc5b00c02c3635eb9df8f93cac8d58c1b6",
+      "word": "affection",
+      "pos": "n.",
+      "meaning": "影响",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "cf6884f18c350d37343cb37c3d9a89437f96dcd964b5426d2b5f1aa940ae64ed",
+      "word": "catherine",
+      "pos": "n.",
+      "meaning": "轮圈外缘装有倒钩的车轮",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b2c9a82cb7290eb3ed7d28f01489378ece6032421c9aa64f8eebea1c39ecc79a",
+      "word": "symbolic",
+      "pos": "adj.",
+      "meaning": "象征的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "14eac4977f2bda2bf088f1ee1763d2949e2989e8b29105beb56fcd4e1f52d57d",
+      "word": "vaccine",
+      "pos": "n.",
+      "meaning": "牛痘苗",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a5038c79257a4b5124ac698760e2ec708705565d97cfbedbf52823f3c34c729f",
+      "word": "provincial",
+      "pos": "n.",
+      "meaning": "外地人",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3d5d167f251a8e83a33f1923a0587607d7d8d377e204e32556ebf224053c3d04",
+      "word": "sterling",
+      "pos": "n.",
+      "meaning": "英国货币",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0298196efc346ecfb6e371d115704e11a68866e53cdfa3fa85fe933a9fbd1356",
+      "word": "secular",
+      "pos": "n.",
+      "meaning": "修道院外的教士",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e8a2512955655355cb0f25fc6a8f3584f79aa8de9a22129cbe8718ea5f8161dd",
+      "word": "scot",
+      "pos": "n.",
+      "meaning": "摊派的款项",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c095d9d5258c2318fdbddc591337ab85415afd065750064361953b2e8d1e0560",
+      "word": "freud",
+      "pos": "n.",
+      "meaning": "佛洛伊德",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5eb564335eb73eeacc5f8cf0faab38b05e358f3e72a2fc8be3365564001c23aa",
+      "word": "gut",
+      "pos": "n.",
+      "meaning": "剧情",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8c91d1f5fb0628e0638eda51ce77a0129b453a86faf1a90a86fc74ebcfa4c341",
+      "word": "reportedly",
+      "pos": "adv.",
+      "meaning": "根据传说",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "052ad3f4820c9560d9f87a2ae366ffb3d3f197923916be3bf9affeefc584ceef",
+      "word": "workout",
+      "pos": "n.",
+      "meaning": "试验",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "dde65a09ba4287b5a33b71cbe880e5b2254ab8d297eadf3ccb88f6d92883da8c",
+      "word": "hormone",
+      "pos": "n.",
+      "meaning": "荷尔蒙",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7719341f33b1ff778f5a0225a3b1cca51541e7d7f3e89462963158273d1ab4d0",
+      "word": "newton",
+      "pos": "n.",
+      "meaning": "牛顿",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e294050841bac4121fb9b781edb65e7308c7d6ca6236cdaf9ba7cc9c370dcf0c",
+      "word": "jordan",
+      "pos": "n.",
+      "meaning": "约旦",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "89e8f3a572182793e0c9cfb1c2edfd9711bdee9454d96b0393222d3820962bca",
+      "word": "behalf",
+      "pos": "n.",
+      "meaning": "利益",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "183c38620aa489a9f13cd60202d99a335a3c6063e4a67d8667e28c91c2249194",
+      "word": "quid",
+      "pos": "n.",
+      "meaning": "一镑金币",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b6d3b8e2ad998a4a328ebbef4527468d55d8fab3021b55003eff0c76f028fa46",
+      "word": "instant",
+      "pos": "n.",
+      "meaning": "立即",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3d4ad18aabc32137f6344c17796c9385ea577e0335bbba1b45684da2472bfa08",
+      "word": "gen",
+      "pos": "n.",
+      "meaning": "消息",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f20470746d8ab084727692acd2ca612d69bcad4f3e0a184c1b1360c5f2479a6c",
+      "word": "protocol",
+      "pos": "n.",
+      "meaning": "草案",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b9af1f255b845031be5026779726e99431c3a871756c1652aca944dca5394f2a",
+      "word": "streak",
+      "pos": "n.",
+      "meaning": "条理",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e325dc04f3c2c6aef4304a062141b832d7ad1bcb598ce508abc4caf46a99d36a",
+      "word": "albeit",
+      "pos": "conj.",
+      "meaning": "尽管",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7ff46ea5b0e37d548978cdb30a724687c685dc3c4b85de86610ae8afbdbba4c5",
+      "word": "thou",
+      "pos": "pron.",
+      "meaning": "汝",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4758c0732c3bd4c30122c4c368dca93285d286b1949ec42845852d8baefb0128",
+      "word": "thompson",
+      "pos": "n.",
+      "meaning": "汤普森",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8f2e09107259a8dec7ae17540daed918a01f42a84fe0fdab00882fc969365bda",
+      "word": "sexuality",
+      "pos": "n.",
+      "meaning": "性征",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5fde165588c6c7a6eed4ced419fa2bda7189e672b629b76ab3fe5d3d29e2d87c",
+      "word": "aberdeen",
+      "pos": "n.",
+      "meaning": "亚伯丁",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6f5ee86f2b71e1b9af6f8672b048167403de657330861fe6a4bf592171544bb8",
+      "word": "dioxide",
+      "pos": "n.",
+      "meaning": "二氧化物",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f9c28c719c7e2c54ded627e55cb6545d848507a40237b3d688d628ab2e22bf82",
+      "word": "allegedly",
+      "pos": "adv.",
+      "meaning": "依其申述",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d964e40ea0c33f36320456133e33ac1cbc331289213b8fc9b617bd781931fe51",
+      "word": "philosophical",
+      "pos": "adj.",
+      "meaning": "哲学的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "21c840f30047c368048b15f6aa690469e02a82eae9e72ca07ec15438364c383a",
+      "word": "theological",
+      "pos": "adj.",
+      "meaning": "神学上的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8a19c57f2bf24c5fb3f46af48cc2b7bc90b56469d01025a52e7111fd80085a89",
+      "word": "don",
+      "pos": "n.",
+      "meaning": "西班牙贵族",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2b7f82e1c145ef47669e2a2b3ce9c7d342fb432299b82e3cfdeb483f80595fa4",
+      "word": "devon",
+      "pos": "n.",
+      "meaning": "德文郡",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7b3f21add4e29eb4375897db39f8b93d9e6988b1d189847d31cc4ab58fccf71d",
+      "word": "vocabulary",
+      "pos": "n.",
+      "meaning": "词汇",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "afe1235a9d42362bcd49104c59c0ca96dc9d0c9c178e2f132f53e9ade36f1bbb",
+      "word": "gospel",
+      "pos": "n.",
+      "meaning": "福音",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6f563228ad80eca1cbf1e2c6885c5b188730d37294cb4016e44d31a01c25e348",
+      "word": "derby",
+      "pos": "n.",
+      "meaning": "德比",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1263b65dad421c2ccfa68e2834ef4fa305a70e56f3c8ffcacdd8d37e973d12b2",
+      "word": "maxwell",
+      "pos": "n.",
+      "meaning": "麦克斯韦",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c89975287d5ba761801076cc1b4ec713045504d27e7fcd55ca339b611b67399e",
+      "word": "exemption",
+      "pos": "n.",
+      "meaning": "解除",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b652315582d67f7586c985a430adb016ca64430a632d579b36a371b7a6ccba25",
+      "word": "motif",
+      "pos": "n.",
+      "meaning": "主题",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3822301e57137050660e5d9489a35b6f7e21c8bfcb394ca12f07a4c35aa93b49",
+      "word": "ft",
+      "pos": "n.",
+      "meaning": "英尺",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a6eac5e60e264dd5b51aeac18f65755f25de0638b0a718bfc1429c04004b0fb0",
+      "word": "calcium",
+      "pos": "n.",
+      "meaning": "钙",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9fbf6a4b3885deef1e079b872963f0b3ecd57d31e322a156c3cd1fe77f3857ef",
+      "word": "privatisation",
+      "pos": "n.",
+      "meaning": "私有化",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9b8fb041808ba4d871f2d1ae8bbd253ef92bc01b3e8f4a4153a66c80341a447c",
+      "word": "semantic",
+      "pos": "adj.",
+      "meaning": "语义的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2983561c05e2151d054c392afb49f29412b1f9e72a94d39b82b26a33dad283bc",
+      "word": "considering",
+      "pos": "prep.",
+      "meaning": "就...而论",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "deda56f65b3504421f57a6f2280785890d37f5718306a1dc0692813ad8b4f8a8",
+      "word": "tenure",
+      "pos": "n.",
+      "meaning": "享有",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "775e8c299b8be364315a6e9c92ee72e544a0ad092bea94a057f42797f48f137c",
+      "word": "fuck",
+      "pos": "v.",
+      "meaning": "与...性交",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c2a53c421ed4bde0ae68f42bed56391cc3d22d93b496d94f220cfbebc6f8ea35",
+      "word": "stunning",
+      "pos": "adj.",
+      "meaning": "打昏迷的",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "203c92be472332db731c24a4b20684ac754973cd8fd9901d9f2a25f813c8b0fd",
+      "word": "trout",
+      "pos": "n.",
+      "meaning": "鲑鱼",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "822680bea0b04ee223e7db52d5c583c18ab38ff836fb451b426515886e0f743b",
+      "word": "lyrics",
+      "pos": "n.",
+      "meaning": "歌词",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c35fd1df53bfc600f689366f2021866ad0d1665a2b5288508efc53bec7286164",
+      "word": "antibiotic",
+      "pos": "n.",
+      "meaning": "抗生素",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e4effb321912d40fe63bd2c585d99901425e77093bc447d04bd96437919fcc03",
+      "word": "lancaster",
+      "pos": "n.",
+      "meaning": "兰开斯特",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5d6f27e1d64ba10bac7e976476a740909cca66dc6e162ea7792d0f1d256baeee",
+      "word": "hydrogen",
+      "pos": "n.",
+      "meaning": "氢",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0083100a89ffa619ec02e913abbff02ceefebf53f79dcf92d0d5f0491409e794",
+      "word": "seventeenth",
+      "pos": "num.",
+      "meaning": "第十七",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4924a00574c16c8f98b40e08c8670fa85ff9caa34b7e1c8bf179c78316a87316",
+      "word": "hampshire",
+      "pos": "n.",
+      "meaning": "汉普郡",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0a101dad4b2284825f3ec56420bfbf58d2e4f386a9409415e631cbc3f58c1d94",
+      "word": "specialise",
+      "pos": "v.",
+      "meaning": "特加指明",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d33919cdc36160057a01332b9cd5e5487f5461e660206c8aadeefa2d6772bc17",
+      "word": "suffolk",
+      "pos": "n.",
+      "meaning": "萨福克",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e5f637d7973ed74719a1b9d6e0b8105011c4243378865d2ad42dd540d12b3da0",
+      "word": "sponsorship",
+      "pos": "n.",
+      "meaning": "发起",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "fa94ce6391e98f9231b8370bfddeefb9e673a0120dba109998d8848b72cd578f",
+      "word": "canterbury",
+      "pos": "n.",
+      "meaning": "坎特伯雷",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9060a0f0907209b4e80a62e31d24a572d1406ed5c29f57c737d9289d01a1a2ad",
+      "word": "referral",
+      "pos": "n.",
+      "meaning": "参照",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0803fdd81d9cf60e6dc7e37b9edd99a0ad2c148098521fcef6f158a14ae8e558",
+      "word": "juliet",
+      "pos": "n.",
+      "meaning": "朱丽叶",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "90f3b9a0c63fe12c89e8f73271bf1c82f9fb21a94923b990b96abf268d9245e4",
+      "word": "enzyme",
+      "pos": "n.",
+      "meaning": "酶",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a66a43daa9c4286ce849cd1231c3f00ae3125ba2b5353d707a5c02ea7fe9d2ff",
+      "word": "constance",
+      "pos": "n.",
+      "meaning": "康士坦茨湖",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "86e36a498f91e6cefd0b8eae6d7f15cca4e69fb8861f358e98c2fe784839b4c2",
+      "word": "thorough",
+      "pos": "adj.",
+      "meaning": "十分的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "228ec60b4306b6f098ccfe03e6f17d264c7ec691fe8f474713c8c72c032ca64c",
+      "word": "nationally",
+      "pos": "adv.",
+      "meaning": "作为整个民族",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c0236955f42447c2aa091f37be051c57d8d936fb2dd84953f40a215099c3787f",
+      "word": "assertion",
+      "pos": "n.",
+      "meaning": "断言",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "263c9534b24b6c9b3820b6b83e3ce34133fa134a3f83b40c2e8684fd67fb4768",
+      "word": "efficiently",
+      "pos": "adv.",
+      "meaning": "生效",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1f473d9d30abe1fd9cced4661acf2e3f77d0d89114a48f112f9a278eb0e41a33",
+      "word": "payroll",
+      "pos": "n.",
+      "meaning": "工资名单",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f25f4340f6d6d97678ac0bf625500d3bf1a168cd6cd2534de3df4c584869f3ab",
+      "word": "collins",
+      "pos": "n.",
+      "meaning": "柯林斯酒",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "93a26ff51c37667166d5fa9c0932b165dfe1d9c0ef92eb5608eec4be1c97c6cb",
+      "word": "skinny",
+      "pos": "adj.",
+      "meaning": "似皮的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4a910217d0be9dcaad87089057c218563d5ad83450df8dc12dbf6d738650ca9c",
+      "word": "ethnicity",
+      "pos": "n.",
+      "meaning": "种族划分",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "317ac3b14f9e21c3429a1a4e82c9e5dcf572006fa703a054df5ad89cf6a15363",
+      "word": "ironic",
+      "pos": "adj.",
+      "meaning": "冷嘲的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "dfa752da50fb6dcc2990fd2dc081f26e64281ed3bb2eb8722a3502c803b87a51",
+      "word": "disciplinary",
+      "pos": "adj.",
+      "meaning": "训练的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c30aaac0f57acb7ee043b49f00baad8a7f467ece1c6549d14f9b3aee98795005",
+      "word": "blake",
+      "pos": "n.",
+      "meaning": "布莱克",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "aa65713fcc5bda9c33f81da71c8b2309ce9ab29c293b417063f56e14405b6679",
+      "word": "alpha",
+      "pos": "n.",
+      "meaning": "希腊字母表的第一个字母",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "790f09c99235f987d819206cc0f44f25b83025ba192914cf3381d9aaea227b89",
+      "word": "shah",
+      "pos": "n.",
+      "meaning": "沙",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "cd76688baa39e0fa1a0ff80a47244cd90c3d5adc2f37c89304720d1955b8b92b",
+      "word": "lexical",
+      "pos": "adj.",
+      "meaning": "字典的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d924ddc4e0cd4e6abf74c4e1d0d7bfe528dca14e639769d22ee34cd49a2a77ba",
+      "word": "technically",
+      "pos": "adv.",
+      "meaning": "技术上",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "dfce7c22476a2fe5e774607153cb5389621a95571b899013e39ac1c6a0bb64c2",
+      "word": "duly",
+      "pos": "adv.",
+      "meaning": "恰当地",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6d476a6e6ecc0abda3c1574680839f84293cba4a8a56113a37adb7c3e7cac9e8",
+      "word": "fundamentally",
+      "pos": "adv.",
+      "meaning": "基础",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7d19dc115f3dac98c78238444e210c98ba697b1f3a62bbbfc2587b2decd3efa8",
+      "word": "quantum",
+      "pos": "n.",
+      "meaning": "量",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d4378968e36c8950d16752b45e6abb5477a4bae8029bfb1386bbcfda6fcff038",
+      "word": "con",
+      "pos": "v.",
+      "meaning": "精读",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "54c7ded1d1b057e8ebc9a2780c2efed7062c2db49dff37e8f09aa92a39752d65",
+      "word": "interpreter",
+      "pos": "n.",
+      "meaning": "直译程序",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b0bf2502a26d923b60d6251bd68ce15a7f978befeffc8be461a6f6fac4f4e011",
+      "word": "millennium",
+      "pos": "n.",
+      "meaning": "千禧年",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9c0c7db2345d295026eef125295e4cbea74522ba6527fa7be2fda1bd6ed0fa0a",
+      "word": "litre",
+      "pos": "n.",
+      "meaning": "升",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d236dee52f1785a9810868a8f1ff192c40258ad4489b33dca9e3e127ab4656b4",
+      "word": "nelson",
+      "pos": "n.",
+      "meaning": "肩下握颈",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "99a02b508559afa78a6944b3f9cc34b04c91dd4024644e7ed4222450b4bf31d0",
+      "word": "vietnamese",
+      "pos": "n.",
+      "meaning": "越南人",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ed0b559883caf5c94fc926bd9b99a09f146ebcbf9b81b824a0eee4f0dad5ef35",
+      "word": "richmond",
+      "pos": "n.",
+      "meaning": "里士满",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2ae46432367fe1e3b573cce89a48f525d97586001e5d47b6bc295606b864c088",
+      "word": "saudi",
+      "pos": "adj.",
+      "meaning": "沙乌地阿拉伯的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c0888693d8bae946ae390c307b43e0ede260aa7f29733fec72c82137aa6f7f32",
+      "word": "communism",
+      "pos": "n.",
+      "meaning": "共产主义",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ba63ca46ebf63e32aaab8af312d63051da364350559ad57b29af5ddd0cab274c",
+      "word": "legitimacy",
+      "pos": "n.",
+      "meaning": "合法",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "16561d18d44465120af426cd614aa6acf6c2d6a6033c0befa64338112677af2d",
+      "word": "culturally",
+      "pos": "adv.",
+      "meaning": "从文化角度",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "725f3a31065098b6ead84567aed9acc063158642741f3f90f0f3a48b1e7c36bc",
+      "word": "spelling",
+      "pos": "n.",
+      "meaning": "拼",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5b377b429322999a77cd1f28439263b56887dba31caf65ab01e904c73d6b0f3a",
+      "word": "sixteenth",
+      "pos": "num.",
+      "meaning": "第十六",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5f57ad369c89b104d088458c128aabd2b6ce8f1efbbbe455f352b8b2ea99ca9e",
+      "word": "dan",
+      "pos": "n.",
+      "meaning": "段",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2c582ddbcabbe8b75b25313d78f085c4d2a599af7339827d0c0b151f50cdc224",
+      "word": "par",
+      "pos": "n.",
+      "meaning": "标准",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "baa8a30459cff6054f2ab915d4637a3d23d196ce8b2bb5d04716c66e39f8b569",
+      "word": "ministerial",
+      "pos": "adj.",
+      "meaning": "部长的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9f19a462cb611b66314f7fa143cd35df995ffba00858ca506ce91ed9109a4708",
+      "word": "governmental",
+      "pos": "adj.",
+      "meaning": "政治的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "02b89d99dddfd26aef62553581b845683a16befd87d35b18cb2f9ce221367eff",
+      "word": "microwave",
+      "pos": "n.",
+      "meaning": "微波",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3984d3e7281b33b9bf7cbe3814e437211c77e3994da70d613c524cdb05fb7c1d",
+      "word": "heroin",
+      "pos": "n.",
+      "meaning": "海洛因",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a700eb2879a33517d4cb0caa0ce3db36526a5a12cca76de66bfeed6b816c7203",
+      "word": "keynes",
+      "pos": "n.",
+      "meaning": "凯恩斯",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ff31615c16896fdc02ac6ee1af5b974f6e02b301b81fadf9fe0d5b26af0d25cd",
+      "word": "sri",
+      "pos": "n.",
+      "meaning": "斯里兰卡",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7ab7673245f2f5f2afc8c62f00ae12203fb5918d5547d437bd978631cb7ae9e3",
+      "word": "nationalist",
+      "pos": "n.",
+      "meaning": "国家主义者",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d2e1f07be496abb3259ef68605a8e61bec20ab9473bd04efd4fa6f69993bddb1",
+      "word": "saying",
+      "pos": "n.",
+      "meaning": "叙述",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6ea20621c877d2bbf5653728ca59ae8bf1d7aae4be068e3f6d8090d818330489",
+      "word": "footage",
+      "pos": "n.",
+      "meaning": "英尺长度",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "07cefa0358c55cbef9b6bc2227991a2462e293c81e715485e31d316bc8adb07b",
+      "word": "substantive",
+      "pos": "adj.",
+      "meaning": "表示实在的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "749ab0a8299d51943d7e591a16950783b7865fc5060d2fc005c56b9fe8d82602",
+      "word": "hectare",
+      "pos": "n.",
+      "meaning": "公顷",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8ea8b5a9ab04e9ba273c0249d1ccf1c92f6202eae6171dba89ab75a524fabdbf",
+      "word": "franco",
+      "pos": "adj.",
+      "meaning": "免费的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "832b80e8ab63ad265fef4d3aefefd64c8053a0d786b5a5a69722a1ae25b3a76f",
+      "word": "bosnia",
+      "pos": "n.",
+      "meaning": "波斯尼亚",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0681e63070e6b52605085c95d1501eed5933c5d52cb91221dc39b5fa978f9077",
+      "word": "sophomore",
+      "pos": "n.",
+      "meaning": "二年级生",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ceb28b0cf06efe3bfa3503e03e98d3a5d5d524ccd78d195569ee6d3101dd9d53",
+      "word": "doing",
+      "pos": "n.",
+      "meaning": "行为",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "db7482d7591456a9baf8ecf3ff6b0905c7ac4a32a7218ec3a44a5859fa3d0d4f",
+      "word": "exceptionally",
+      "pos": "adv.",
+      "meaning": "特殊地",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "99e24ecea80645e2de2b683757f7ad52e13f55c689daef7efc2d1303dcc34b1f",
+      "word": "broadway",
+      "pos": "n.",
+      "meaning": "百老汇大街",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3c8f29bd24f63d98e061f4ab087e03b9b4be1618f4506809bf53fc73a65f4dc9",
+      "word": "gallon",
+      "pos": "n.",
+      "meaning": "加仑",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3cccba515fe01322d7b495a57659ceb2a2fdeb78b0fcd694d884eb3a020e98e5",
+      "word": "worse",
+      "pos": "n.",
+      "meaning": "更坏的事",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "cb79cb33aa3167ff16a6143cd91ba3bb2961c49e2b6c2df7284b5b8333c1bcfb",
+      "word": "franc",
+      "pos": "n.",
+      "meaning": "法郎",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d4a01fcad3f7eb142c7c1b9b7652cf18d6dd1f96a403c30e31c19ae8823ff131",
+      "word": "savage",
+      "pos": "adj.",
+      "meaning": "未开化的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "443db2e00963876564dca48eebd3a266181e2b5cde6f0a183cffdf46532ca474",
+      "word": "willingly",
+      "pos": "adv.",
+      "meaning": "自动地",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "77b147b687fe325badceee3bde0b3c3a86d3e3c77b4a4f0d30b274c438cf9974",
+      "word": "thriller",
+      "pos": "n.",
+      "meaning": "使人激动的东西",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "fcb688d4b4d6fa1316ab9dc3e0e45724bbb2264b4a3f4e1e555c60edcb0947a2",
+      "word": "rhyme",
+      "pos": "n.",
+      "meaning": "韵",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a6aa5ab5b23f8fc8b516d36682ce27fbf03454bc4a3b79e6dd558a2bd726667d",
+      "word": "centimetre",
+      "pos": "n.",
+      "meaning": "厘米",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2ca2ad59d75dbd8933134c062a3a10e4bf18d31eea567d19173c126a822eccd5",
+      "word": "zip",
+      "pos": "n.",
+      "meaning": "尖啸声",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8d00941a30d45ab4c854911b018b22a86f748d4a33511683f6d243dd4f806a7a",
+      "word": "motto",
+      "pos": "n.",
+      "meaning": "箴言",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6242e8ba1444a281f3c7f1d4987e5f60caa23c7d1357d921597afcb3fbed1c6c",
+      "word": "anyhow",
+      "pos": "adv.",
+      "meaning": "无论如何",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "33c9ba859c2025380eb2b4dc01a91b09f95f77afb4245f69fe46df895a906fda",
+      "word": "gram",
+      "pos": "n.",
+      "meaning": "克",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0550b3e985ef4ca5986060e6ee8a45197935868bb1ebc6a36de701150ec6d180",
+      "word": "caption",
+      "pos": "n.",
+      "meaning": "说明",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "51cf39fe4cee6fc8beb399a3810b2957ca35d21f028b934683194443b0c355e3",
+      "word": "alphabet",
+      "pos": "n.",
+      "meaning": "字母",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "adc37ba8943c098c11b6dcecf660a3bc0eff32ad66a01907dc52c6db189e0a40",
+      "word": "punctuate",
+      "pos": "v.",
+      "meaning": "加标点符号",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c7c5abb36758e9eeb12d74d1597b2e51ae2954ed7c5267556fe9154077485679",
+      "word": "idiom",
+      "pos": "n.",
+      "meaning": "习语",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d5c7cfa02428f82f7c9cc97d76059816547f61da73c39a7d139ba15af30681a0",
+      "word": "northwards",
+      "pos": "adv.",
+      "meaning": "向北方",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9c3f1bf234150c5571c9d90b8ef57c812e9bdd78b384bd30d34605df725eecb6",
+      "word": "bingo",
+      "pos": "n.",
+      "meaning": "宾戈",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c670db932a635ab17b47c143d706ef0a1208161d9396c0a17b1bb99c631e1254",
+      "word": "algebra",
+      "pos": "n.",
+      "meaning": "代数学",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "39906280999875123ab108882efacc29c0474698d643179ee2fa6e2fe07dc883",
+      "word": "furnished",
+      "pos": "adj.",
+      "meaning": "家具",
+      "stageId": "senior",
+      "reason": "Exact game word/POS/Chinese gloss needs lexical clarification; do not silently substitute another sense.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6016db11dc6ab78936e776349697ebf545715eda00587987f627a5a66d7a815c",
+      "word": "westerner",
+      "pos": "n.",
+      "meaning": "西方人",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "11bb5029d9dde81d0bb7675b0112adc3b529b55bf712e1d7f1b09fb000671ac2",
+      "word": "postcode",
+      "pos": "n.",
+      "meaning": "邮政编码",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "01f8d7638cf03abd35d65dea9b6755178d3e8d0351d65a4c695242b77d33deaa",
+      "word": "motherland",
+      "pos": "n.",
+      "meaning": "祖国",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9b26f5714d0aaceb4810db90d0961f93722e2f9dec2561f552712bc4d02b33ce",
+      "word": "centigrade",
+      "pos": "adj.",
+      "meaning": "百分度的",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c1a8201290f21185eb8de1be1a7b555178f23d17ed53d2e7d1ee0460479ff7d8",
+      "word": "radium",
+      "pos": "n.",
+      "meaning": "镭",
+      "stageId": "senior",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0d402900e6a2e0102c5d4c2470d9a9a15cd4ab516ea6a5eeb744f195ec0f80c6",
+      "word": "actually",
+      "pos": "adv.",
+      "meaning": "事实上",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "286c6103d50d17517e385a6d02a1d9b3b2580b00b2bcf019cbb51e8297c9816c",
+      "word": "economic",
+      "pos": "adj.",
+      "meaning": "经济上的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3e8776a8a61cb6fba997ed3850ad7e3c998f3304fc4aedea5da64aa6460ddf0a",
+      "word": "federal",
+      "pos": "adj.",
+      "meaning": "联邦的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4049d74bd74601f0c8bf456e1686d6510f0b41d50e95804bbeb3f5c8bb260911",
+      "word": "republican",
+      "pos": "n.",
+      "meaning": "共和主义者",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "86208c45129d4e168cef4423762073e5a9d4433f234f71466f584b3b9b42e489",
+      "word": "financial",
+      "pos": "adj.",
+      "meaning": "财政的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d8aa746a168b193c15df710f399977fb541180c4a7e32c6007bb73a642b105d6",
+      "word": "economy",
+      "pos": "n.",
+      "meaning": "经济",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "574e5436796506b450bd01a9951acf04fe85c13c379f53ef013a865d3f886888",
+      "word": "factor",
+      "pos": "n.",
+      "meaning": "因素",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2f8af645e6a361ae801bd5f89fef06fafa4e25ff2cc1aa12416cbccbaf8a9450",
+      "word": "recently",
+      "pos": "adv.",
+      "meaning": "最近",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ee23b8fe168739e3398e366f46f4c85da518c38442bf67d05262bfc8d1a23713",
+      "word": "ensure",
+      "pos": "v.",
+      "meaning": "确定",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8d2476465a2aa4dcc1b2fde3a67e220f3f92d1499fbfc901d2203c539cf325ec",
+      "word": "county",
+      "pos": "n.",
+      "meaning": "县",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d1101bceb9a8d69f7602d96ef48bba7806072255b3484f4eac581e13ec8da821",
+      "word": "generally",
+      "pos": "adv.",
+      "meaning": "通常",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0fc98a1e8ccf6d85b3f6dcc7edc017a86682059309522b2d22aab9bb52e2d20d",
+      "word": "executive",
+      "pos": "n.",
+      "meaning": "执行部门",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e979a6944d2200cf82544105c5b0abc8860327932df6b574e10c0dedd8c8175f",
+      "word": "commission",
+      "pos": "n.",
+      "meaning": "委任状",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a6d668970bfad41e857075befe45adeeb837929bf10ce337762e723619bf85de",
+      "word": "item",
+      "pos": "n.",
+      "meaning": "项目",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "20064b3478a91d17c3606595d6e900c565c1296fc4bd3b21e103c65944c1af7a",
+      "word": "perpetuate",
+      "pos": "v.",
+      "meaning": "使永存",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4da44b5d37865349de9aac299dea96da2535a20359e3cba2c7ec600f84acd904",
+      "word": "dictatorship",
+      "pos": "n.",
+      "meaning": "独裁者之职位",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f1355d49496b65915620545513fdd43c81942294c3d63fafc0d721fcd11d6b93",
+      "word": "heterosexual",
+      "pos": "adj.",
+      "meaning": "异性的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b42ca7f68221c137a8376fca59ad833acf97d34503181414fcd57e666834df5a",
+      "word": "lebanese",
+      "pos": "adj.",
+      "meaning": "黎巴嫩的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ab7e8ae3a2d05ae7a044be59878e9a2a4d39deea78df20d8b803f102ff6339cf",
+      "word": "methodist",
+      "pos": "n.",
+      "meaning": "墨守成规者",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "bbf5bc57367007d096505bdb22822934a15037047c5d4d388e5f54214d3207c1",
+      "word": "blog",
+      "pos": "n.",
+      "meaning": "博客",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "458f56fc4c01a864508b9c5f84505c72d7fe98fad71f3e029d1c2ae62c7286b1",
+      "word": "thirteenth",
+      "pos": "num.",
+      "meaning": "第十三",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "cfef51152a025a91db9bce8ceef4a7c27f61841528407838414a2abd73d63bf4",
+      "word": "saga",
+      "pos": "n.",
+      "meaning": "传说",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3c500467ad81797dc2040498cfeb15dd3d6d06b1526280370aa370130c2b5f53",
+      "word": "preoccupied",
+      "pos": "adj.",
+      "meaning": "被先占的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1ecca2859e33b670346360305af7db5e43c38e98dd675e3bf47256b33f95465f",
+      "word": "autopsy",
+      "pos": "n.",
+      "meaning": "验尸",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7256b98508c156b5a4aea1f5c02396c17b03f4a722bf5eed3ebc21e4aca11f8e",
+      "word": "heathrow",
+      "pos": "n.",
+      "meaning": "希思罗机场",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a18fda3ae1a9d0e96c8586c53461b09825264b3961b73e8860ecd74c22af5bfc",
+      "word": "unofficial",
+      "pos": "adj.",
+      "meaning": "非正式的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "120567e4cb7534dcd66494b2c629e65bf83c8c09f9038b1e093a3075f9d94482",
+      "word": "psyche",
+      "pos": "n.",
+      "meaning": "灵魂",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1552bac4ebf5761360386a0c3bdca0de51a36b425f961a589a2125dda9b60572",
+      "word": "penis",
+      "pos": "n.",
+      "meaning": "阳物",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "14e9afbb22aca30aa84f38a06f9fc35373c9464bcf212d668190e3c4fe0ce166",
+      "word": "times",
+      "pos": "n.",
+      "meaning": "时代",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e968de35cbc374f3cd2e3b88424290d5282ffd7ae1b9f3af17f79ea33bf41dea",
+      "word": "guinea",
+      "pos": "n.",
+      "meaning": "几内亚",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "db27a67e0978b4008cccba4861c4b512dec4abdb5d9e085ee34746bc433a4c29",
+      "word": "psychic",
+      "pos": "adj.",
+      "meaning": "灵魂的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "bb8099aef1d814cb9dbffae5bf52f41464d90b34170d505f009bff3ff1552a26",
+      "word": "theoretically",
+      "pos": "adv.",
+      "meaning": "理论上",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c4b6671dce6fa180069553486e8414d35a2a6ee3130b694bb851e17d140f0ff5",
+      "word": "aspirin",
+      "pos": "n.",
+      "meaning": "阿斯匹林",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "195a5772d6ad09c76373639e173980dc064f4ec241021d78616d9ade9ae6b377",
+      "word": "inscription",
+      "pos": "n.",
+      "meaning": "题字",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "21ed318ba4becd9377f28ad0173bd9b8f67683876a7f0c4383764707d577e2fd",
+      "word": "fourteenth",
+      "pos": "num.",
+      "meaning": "第十四",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "fa5911fc057e422ecc84a7ed318958955b1edade46e5400e69a6ea98b7361e51",
+      "word": "chemotherapy",
+      "pos": "n.",
+      "meaning": "化学疗法",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1989247e00e440c3d40544f3afe69993fc06dfe7bf674f1a8e1adf39e27343f6",
+      "word": "attribution",
+      "pos": "n.",
+      "meaning": "归因",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "71d5b459a1e0934228b8f7ab70f29f6c541bcca05987cbf5fe3003391eed8596",
+      "word": "erotic",
+      "pos": "adj.",
+      "meaning": "性爱的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1ef5d53f1aaa6442c86576c3f80542f34ef077a781a0c6d3d6120f05ac6e8d56",
+      "word": "prescribed",
+      "pos": "adj.",
+      "meaning": "规定的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c36f2044cac8d8af5680835afc611978b4f2125abdd61da3d18a626d5a627dd5",
+      "word": "picturesque",
+      "pos": "adj.",
+      "meaning": "生动的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "505de45ce0fcf1522e5030a19d461ba9f6faca673dd859a6f6a726fcb49caad0",
+      "word": "abstraction",
+      "pos": "n.",
+      "meaning": "抽象化",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "19141b254dd1857ff226dbdce7f85b709079747b53f3937c001276c61b277a1b",
+      "word": "estrogen",
+      "pos": "n.",
+      "meaning": "雌激素",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0a20dde86db5547409026014fb5b73c7f90ccc49941438849d2b732298ef10a8",
+      "word": "genesis",
+      "pos": "n.",
+      "meaning": "发生",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d822c554435eb6225e4f7e68a532f03764685a4ac9a4cb2da3efecf8e76ab8a4",
+      "word": "hyde",
+      "pos": "n.",
+      "meaning": "海德",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a8434468b1357a59b814eecb68c158395ef6446adb32ddb8c5f7d67090a58de0",
+      "word": "incumbent",
+      "pos": "adj.",
+      "meaning": "现任的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "85e9cad39a7d91b43b36a1b94bb7d102e6f08491d3d262ab4b608599ddd1402d",
+      "word": "outreach",
+      "pos": "v.",
+      "meaning": "超出...的范围",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "041ab5bdf870c3168454f2cd85010e56f45def16ac2513e0f1c5a5901f8c8330",
+      "word": "goddamn",
+      "pos": "adj.",
+      "meaning": "该死的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0c88ccdf20b6255381f7a8d22da99f87dfc999029ca5aad32c31a1af368fe390",
+      "word": "gland",
+      "pos": "n.",
+      "meaning": "腺",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e6eff42d88e31a57df2ca44e21b4af70bf4dddee2623cc41f93dc13483cdab4e",
+      "word": "ordinance",
+      "pos": "n.",
+      "meaning": "法令",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7aee29f2f3a4d22cb5e23a2c5bd20a83ecd37a76d0acf8c5053171e167b6462a",
+      "word": "doctoral",
+      "pos": "adj.",
+      "meaning": "博士的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "dc79dc622cfc47aad445648e0120f1b56a3a30651a65ba82efa1c8aa229b7917",
+      "word": "tonic",
+      "pos": "n.",
+      "meaning": "补药",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "70e247eb57837adf472c1a17a81d25ee61a32c7bc67cd422f5695a51d8a76b1b",
+      "word": "episcopal",
+      "pos": "adj.",
+      "meaning": "主教的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f84533b4f46c844ec3b021b8abaf50419198a4afb23bb76b914a069ea65a2ed3",
+      "word": "inward",
+      "pos": "adj.",
+      "meaning": "内心的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8ca565556c2528ef981faa2f9ef57373e9d8f5787577d15e15e78db6b8213f43",
+      "word": "sherry",
+      "pos": "n.",
+      "meaning": "雪利酒",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c6af1333e9e8466de8297c54550015d943438d1d246e6864a1fefd7aa5d1d3bb",
+      "word": "capitalize",
+      "pos": "v.",
+      "meaning": "以大写字母写",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e0f8ef5f0d35bd6df72cc8a09848aa9248485617aa04ee37c7cc91be79a6d81f",
+      "word": "recommended",
+      "pos": "adj.",
+      "meaning": "被推荐的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4c8cddb0f26564cad0c0a709ab60bc2b47b2330cc79029daaf7485592b230c83",
+      "word": "ascribe",
+      "pos": "v.",
+      "meaning": "归因于",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "626887d38354d624b5c51f2343934109f6a65c62ab622127b1c86e8be3dead43",
+      "word": "martial",
+      "pos": "adj.",
+      "meaning": "战争的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3cebe00dd9d44d6bb392d35bb2449ddea6376a8a42dde2a776875748e1ad62fd",
+      "word": "dropout",
+      "pos": "n.",
+      "meaning": "退学学生",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4283bdcce02d757e271a561d2a9f7f4204e719c2ad4d14c1322316f832533033",
+      "word": "momentarily",
+      "pos": "adv.",
+      "meaning": "暂时地",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2bdb8326244f7e6fcebd5c779374cd9ef3f8268f8c58c7fa1732d9419296480c",
+      "word": "neon",
+      "pos": "n.",
+      "meaning": "氖",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6af003a35bdd91fb13aec9d295dcacac2de915ff85cc7d9a9e4bd873f20773ce",
+      "word": "moose",
+      "pos": "n.",
+      "meaning": "麋",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d47346037489d16bc950e374379ad236105926945972915e916b43994a31c79f",
+      "word": "creed",
+      "pos": "n.",
+      "meaning": "宗教信条",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4d4688c4ab157f53d9bd6dae6910db3d5bba3e26a1fc94b168553abccf733793",
+      "word": "prostitution",
+      "pos": "n.",
+      "meaning": "卖淫",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "cfcb32df6bf560bc55ebf028129079a941e4f8cbccd2afbfd5a73b39886a7695",
+      "word": "introductory",
+      "pos": "adj.",
+      "meaning": "介绍的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c8d809e5bf806d8a8cc48fe93c819bd419749284cad192177c49c30f1b2f4d4c",
+      "word": "famed",
+      "pos": "adj.",
+      "meaning": "著名的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c2b840cf5e81ce965480df6d6755ff67386b6780aaa10fe6823533d04ef6c718",
+      "word": "rabbi",
+      "pos": "n.",
+      "meaning": "拉比",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c069b6f2b7470e6da8151c13e3158dec16b9d86953d225178868f9014036725a",
+      "word": "lager",
+      "pos": "n.",
+      "meaning": "贮陈啤酒",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "be00af2320f9e66a70f022cf3012adeb214e47d949bdc6c07086c17a863fc125",
+      "word": "phosphate",
+      "pos": "n.",
+      "meaning": "磷酸盐",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4c24115fd972ec1084b4e519793faf07d088df943a91898fa1d9c12c54d7bfb3",
+      "word": "glucose",
+      "pos": "n.",
+      "meaning": "葡萄糖",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "13eb325987612dc58cee2c7b1d0b8b0e6d236c8132f015ee4501b520d92c3456",
+      "word": "lithuania",
+      "pos": "n.",
+      "meaning": "立陶宛",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "93335fc74a0517ddcda71aaf7e8549227c53d455c66c0adec42d511df501560c",
+      "word": "lexicon",
+      "pos": "n.",
+      "meaning": "词汇",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e0ef3500d67442465c11259864b870ce44044a287b1f48d25ada99da23b69712",
+      "word": "benny",
+      "pos": "n.",
+      "meaning": "安非他明",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3bb1ff4b6faab87cc03b644c260123286eea78c984ae7b871b2ee2714b484db4",
+      "word": "awfully",
+      "pos": "adv.",
+      "meaning": "恶劣地",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "d17c958d722c2e78a9545452f63eda7a59515943a0b4e2bb0d17426452b0821e",
+      "word": "amino",
+      "pos": "adj.",
+      "meaning": "氨基的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "03a09c5600d0f17a97046cd9f3b0375cd65cd111f8b959426355fed2ff86c619",
+      "word": "serbia",
+      "pos": "n.",
+      "meaning": "塞尔维亚",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5046e0882e118cf0f421576d7e0d50d7d1f9e0febae0174959bc621dbfb889d7",
+      "word": "duchy",
+      "pos": "n.",
+      "meaning": "公爵领地",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8695c4127e4ed1d3e9a7cfa0110982f1409f29f509bc3458a9282d5563bd499f",
+      "word": "tsar",
+      "pos": "n.",
+      "meaning": "沙皇",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "dba83bc28cc65f0f6910e2f161574e5c91a7b37f42d90408790fbe35fcdab88d",
+      "word": "subsection",
+      "pos": "n.",
+      "meaning": "分部",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "bb8867d39879f3a86e645da3150bf428e22efdd663a0f918081cd723a381b4ba",
+      "word": "jake",
+      "pos": "adj.",
+      "meaning": "满意的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f1df779782f9f986219aa93dcf2d02ae2a4e532264e7ea34b51040c3c798584b",
+      "word": "ibid",
+      "pos": "adv.",
+      "meaning": "如上",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "423a50236a572883d88b6a773e12e71abf5d1ebdcd6979ea939b7fc3caf79ac0",
+      "word": "pi",
+      "pos": "n.",
+      "meaning": "圆周率",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0e6d3a066b7b6a2063176df2a136c6912eedc2978a7c1cb64588781c82639e7f",
+      "word": "herr",
+      "pos": "n.",
+      "meaning": "先生",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "af63882fb2bd4c5e899f57856cd279b9baa067bd71ed15c9157d17f744974e1a",
+      "word": "carbonate",
+      "pos": "n.",
+      "meaning": "碳酸盐",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f00d95902598c223893375e9fc979a588a51aaeb1518220f5efc7222f96b0eed",
+      "word": "dude",
+      "pos": "n.",
+      "meaning": "花花公子",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a71758a3115adfcb8e35256921dc44469d3cec41b06c923913556b88dc0ea12a",
+      "word": "eternity",
+      "pos": "n.",
+      "meaning": "永远",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5900871aa338176ceebf83acf37b9474a9ece86c37ea0d137637962eae9c72a4",
+      "word": "kylie",
+      "pos": "n.",
+      "meaning": "回飞棒的一种",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0726fc450c0baf111746edae1dd0d62da342c222872abdc65d600d5f346117a8",
+      "word": "synagogue",
+      "pos": "n.",
+      "meaning": "犹太人集会",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "a871e3fda68af5856af729b3780ecd022197c6459cdbcc83d2cfcc35e05fc56f",
+      "word": "antigen",
+      "pos": "n.",
+      "meaning": "抗原",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "610040c503e88af973f87cadbce74648036f3a957c3c92e9693f5a8fb5069f71",
+      "word": "eligibility",
+      "pos": "n.",
+      "meaning": "适任",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9291cc375c368d2a023bd8f79e84be1aff0da82f3724806f1a77c79c6d331b82",
+      "word": "mungo",
+      "pos": "n.",
+      "meaning": "短弹毛",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "75e8141f21ff058a953d63687a1adf2d7c36f150f557ef727406fa8821f1cc8b",
+      "word": "peptide",
+      "pos": "n.",
+      "meaning": "肽",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "8ca2bcc20738345ea41921fe2997363b1295099616126ff65f6ae01ea51db1e2",
+      "word": "ethanol",
+      "pos": "n.",
+      "meaning": "乙醇",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c9bdccf1ba4e701c51565b0820c86fdf3b2c41b534de65cd6b9a7545f6ef6e43",
+      "word": "vodka",
+      "pos": "n.",
+      "meaning": "伏特加酒",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e0f87ef096fa76654dc6cfa303380b5fc36880c60db319f13fd4a3ba6a9aa7a7",
+      "word": "democratization",
+      "pos": "n.",
+      "meaning": "民主化",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "360bebd89d30294e576fb829b48d21f800dda340dee2fb79dcc344fbe0bd0452",
+      "word": "narcotic",
+      "pos": "n.",
+      "meaning": "麻醉药",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c679d7a9be29af7ce5401b8c9770dcf52a8aaa19442f93da37ade409ffe8f888",
+      "word": "whereabouts",
+      "pos": "n.",
+      "meaning": "下落",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f529430b770398ab21c3669fd72b56a6dbe6ade6ff0b731dd1b0dd13b7d78b2a",
+      "word": "unconstitutional",
+      "pos": "adj.",
+      "meaning": "违反宪法的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3d2cddf003d1944a6b7d43be912d08ef37bc156a5f7d84beb90cd88a7670d5a0",
+      "word": "sophistication",
+      "pos": "n.",
+      "meaning": "诡辩",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "615de09a87977d9bf43cc201fc3a23e6e56150116ca6d1f7db9730c37a5e97e3",
+      "word": "denomination",
+      "pos": "n.",
+      "meaning": "名称",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ba9f44fde856239e9bcf492eaf9496bcad42442c8ea73d59e7a37719e770ad87",
+      "word": "consolidation",
+      "pos": "n.",
+      "meaning": "巩固",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "60406f7fe75fc7bcfb99c1ac1ff23ac26a7b547ef7ab610ff7e243650d6b4dae",
+      "word": "stigma",
+      "pos": "n.",
+      "meaning": "耻辱",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7c91f1750b13c65dba2786599d963916eef152f974691225cedfb34e77822edb",
+      "word": "digit",
+      "pos": "n.",
+      "meaning": "数字",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1ed9ed3d50ca6939376af2ff41e3dfcd7b4764eef8786bab86cc954da3cf80fb",
+      "word": "unlucky",
+      "pos": "adj.",
+      "meaning": "不吉利的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "eb527cddd3e996dc3982114f3e417a6d9617ed0becf2fdf156b29387fb3f4128",
+      "word": "contingent",
+      "pos": "adj.",
+      "meaning": "或许发生的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "1715fd6a8982c5272ba90772718861587564f8be997c098aab601f416588d5dd",
+      "word": "charismatic",
+      "pos": "adj.",
+      "meaning": "魅力",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "48958295d6f1ced7a4cc07a9dcd8853527cf4fddc7cb4c5f7740ac63b4116563",
+      "word": "continuum",
+      "pos": "n.",
+      "meaning": "连续统一体",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "4bcda1b420f5d69f4119df652661f35bf4e19af8b65cbd31957d916c244fe405",
+      "word": "indispensable",
+      "pos": "n.",
+      "meaning": "不可缺少之物",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ccde1e4beff6fc862e71e630306163d965107ba13c6a8cc5c384258d70334dfb",
+      "word": "insurgency",
+      "pos": "n.",
+      "meaning": "叛乱状态",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "6df571687857181a277a779803e0be9ee6115c182813cb4004f951c0a8b972a7",
+      "word": "zoning",
+      "pos": "n.",
+      "meaning": "分区制",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "314b2a3bd345399a53f613be9c8ffeac8b4b805f97292f72b24061c76a57620c",
+      "word": "doctorate",
+      "pos": "n.",
+      "meaning": "博士头衔",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "18a56adbc25b1ebb7817c8fb0481f29ba9c2ed423d158ef34aec7f66a4573ad7",
+      "word": "upbringing",
+      "pos": "n.",
+      "meaning": "教养",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "ce3c99974dac9c23e3f2324736563d1f616af6b1ff23becf01ee8c06330a9586",
+      "word": "toxin",
+      "pos": "n.",
+      "meaning": "毒素",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "5f0256499aaa17f6efaa338340d3c15c799d247979297a19a2d126df949a047d",
+      "word": "condemnation",
+      "pos": "n.",
+      "meaning": "非难",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "28dc7c42266ecb52fec36c3821504f3c012bea70c1d112637f57ea86880aee55",
+      "word": "drastically",
+      "pos": "adv.",
+      "meaning": "激烈地",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "c6045645d3abdd9cd2ba4384e6cf22bbceb33009fce5bb35c5487b52d590ea41",
+      "word": "undue",
+      "pos": "adj.",
+      "meaning": "不适当的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "51dfa4d9259b813983f69bf51c9c0559e625ec65c3c94c5ccbf8874f367f884f",
+      "word": "cheaply",
+      "pos": "adv.",
+      "meaning": "便宜地",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "9339199806147e3a5c16ccd7a1e3bd41bd706e8a8882d2757a1d49dcf20ad4ab",
+      "word": "ghetto",
+      "pos": "n.",
+      "meaning": "犹太人区",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "3d69c272d3b2d8a00cd3d0dde1ab49535f9b4a94dc037cae033207c3fc76ca74",
+      "word": "allude",
+      "pos": "v.",
+      "meaning": "暗指",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "2a8374598600480f9b000dc12e2a0047b8c041f4e9522d3ca63112da0458bd27",
+      "word": "epic",
+      "pos": "n.",
+      "meaning": "史诗",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "74ff6744a06954c60ed7b6319e08f29dec4a3fcaa22d1f53a6b617660083d57b",
+      "word": "informative",
+      "pos": "adj.",
+      "meaning": "提供消息的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "78bc9958b6a82e0a8c8cf716c4a3dfe0e9364782ec810ad45956a18e67b8a0d7",
+      "word": "rogue",
+      "pos": "n.",
+      "meaning": "恶棍",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "e756a356da62b9aa3b486636036ca094fc510b266aad30a0bd41e131bdd1d110",
+      "word": "seduce",
+      "pos": "v.",
+      "meaning": "唆使",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "0af0f5c6f8601ff2598dd00ee76bf433ce8a2537463ca33fdc23553c39ceaee9",
+      "word": "entrepreneurial",
+      "pos": "adj.",
+      "meaning": "创业的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "7f952196b1220eda291d677dc72ad437d0bcaa86418d191a5187051be6120022",
+      "word": "cleric",
+      "pos": "adj.",
+      "meaning": "牧师的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "b7bdbccd8b440473f2ec6811dea068618ad627c84fa1adc6d3e0f48900220ced",
+      "word": "sensational",
+      "pos": "adj.",
+      "meaning": "使人感动的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "61a8f5a4f891400b91cf073837d0bae771cdad9adeaeaea8f478175c0899b518",
+      "word": "normative",
+      "pos": "adj.",
+      "meaning": "合乎规范的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    },
+    {
+      "senseId": "f24dc77e24ba9a6691e8b4bbe398c05135ea65bac35a1db417b441ac5fd480c0",
+      "word": "brisk",
+      "pos": "adj.",
+      "meaning": "强烈的",
+      "stageId": "cet4",
+      "reason": "No sufficiently unambiguous text-free scene confirmed for this exact POS and Chinese gloss in this round; preserve for semantic review before generation.",
+      "reviewed": false,
+      "status": "pending_sense_review"
+    }
+  ],
+  "createdAt": "2026-12-03T04:12:23.428298+00:00"
+}
