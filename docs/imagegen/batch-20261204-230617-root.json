@@ -1,0 +1,2788 @@
+{
+  "mode": "built-in image_gen",
+  "tool": "image_gen",
+  "runId": "20261204-230617",
+  "group": "root",
+  "threadId": "01a2434c-c7e5-7912-91b9-c0c1de77d3ac",
+  "startedAt": "2026-12-04T23:06:17.424563+00:00",
+  "status": "closed_with_holds",
+  "claims": [
+    {
+      "senseId": "2bdabfdb05c7de0ff43e9fc7f4a98b37ea366a9dd893a8b9895c5a4a4f293216",
+      "wordId": "dict:transcribe",
+      "sourceId": "dict:transcribe",
+      "word": "transcribe",
+      "pos": "v.",
+      "meaning": "抄写",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"transcribe\",\"pos\":\"v.\",\"meaning\":\"抄写\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A person carefully copying the visible shapes from one open handwritten page onto a second sheet using a pen. Both pages show matching abstract nonalphabetic marks only, no readable letters. The act of copying the original is clear.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/2b/2bdabfdb05c7de0ff43e9fc7f4a98b37ea366a9dd893a8b9895c5a4a4f293216.webp",
+      "status": "pending",
+      "scene": "A person carefully copying the visible shapes from one open handwritten page onto a second sheet using a pen. Both pages show matching abstract nonalphabetic marks only, no readable letters. The act of copying the original is clear.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3",
+      "wordId": "dict:calibre",
+      "sourceId": "dict:calibre",
+      "word": "calibre",
+      "pos": "n.",
+      "meaning": "口径",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"calibre\",\"pos\":\"n.\",\"meaning\":\"口径\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: Close view straight into the circular bore of a large clean metal tube, with a mechanical caliper physically spanning the inner diameter; diameter and measuring jaws clear, no numbers or labels, no ammunition.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/c6/c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3.webp",
+      "status": "pending",
+      "scene": "Close view straight into the circular bore of a large clean metal tube, with a mechanical caliper physically spanning the inner diameter; diameter and measuring jaws clear, no numbers or labels, no ammunition.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "01d814ee9b42bb6c720c17045d6668169173eb7f6358424470103674bc39be10",
+      "wordId": "dict:bony",
+      "sourceId": "dict:bony",
+      "word": "bony",
+      "pos": "adj.",
+      "meaning": "如骨的",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"bony\",\"pos\":\"adj.\",\"meaning\":\"如骨的\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A very thin elderly hand with prominently visible knuckles, tendons and bony contours, natural respectful appearance, no injury, close view centered on the bone-like angular shapes.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/01/01d814ee9b42bb6c720c17045d6668169173eb7f6358424470103674bc39be10.webp",
+      "status": "pending",
+      "scene": "A very thin elderly hand with prominently visible knuckles, tendons and bony contours, natural respectful appearance, no injury, close view centered on the bone-like angular shapes.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02",
+      "wordId": "dict:shear",
+      "sourceId": "dict:shear",
+      "word": "shear",
+      "pos": "n.",
+      "meaning": "修剪",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"shear\",\"pos\":\"n.\",\"meaning\":\"修剪\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A sheep shearer carefully clipping thick wool from a calm sheep using hand shears; a clearly shorn smooth patch contrasts with remaining fluffy fleece, pile of removed wool nearby.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/57/575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02.webp",
+      "status": "pending",
+      "scene": "A sheep shearer carefully clipping thick wool from a calm sheep using hand shears; a clearly shorn smooth patch contrasts with remaining fluffy fleece, pile of removed wool nearby.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "f91ed482232ecbfcd0446f0c69838410dba02ed4aa8b42083488f66f3c7733fe",
+      "wordId": "dict:erection",
+      "sourceId": "dict:erection",
+      "word": "erection",
+      "pos": "n.",
+      "meaning": "直立",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"erection\",\"pos\":\"n.\",\"meaning\":\"直立\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A single tall wooden post standing perfectly upright on a flat horizontal base, entire vertical post visible alongside a person for scale; focus on the condition of standing erect, no writing.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/f9/f91ed482232ecbfcd0446f0c69838410dba02ed4aa8b42083488f66f3c7733fe.webp",
+      "status": "pending",
+      "scene": "A single tall wooden post standing perfectly upright on a flat horizontal base, entire vertical post visible alongside a person for scale; focus on the condition of standing erect, no writing.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d",
+      "wordId": "dict:fife",
+      "sourceId": "dict:fife",
+      "word": "fife",
+      "pos": "n.",
+      "meaning": "横笛",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"fife\",\"pos\":\"n.\",\"meaning\":\"横笛\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: One traditional small wooden fife, a simple slender keyless transverse flute with six finger holes and a side blowing hole; whole instrument visible horizontally with a musician holding it sideways to the lips.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/38/38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d.webp",
+      "status": "pending",
+      "scene": "One traditional small wooden fife, a simple slender keyless transverse flute with six finger holes and a side blowing hole; whole instrument visible horizontally with a musician holding it sideways to the lips.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81",
+      "wordId": "dict:gag",
+      "sourceId": "dict:gag",
+      "word": "gag",
+      "pos": "n.",
+      "meaning": "箝口物",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"gag\",\"pos\":\"n.\",\"meaning\":\"箝口物\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A loose soft cloth gag tied across a seated adult theatrical performer mouth, knot visible at back and hands free holding the cloth ends; focus on the cloth mouth-covering object, neutral stage rehearsal and no violence or distress.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/37/3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81.webp",
+      "status": "pending",
+      "scene": "A loose soft cloth gag tied across a seated adult theatrical performer mouth, knot visible at back and hands free holding the cloth ends; focus on the cloth mouth-covering object, neutral stage rehearsal and no violence or distress.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19",
+      "wordId": "dict:ginger",
+      "sourceId": "dict:ginger",
+      "word": "ginger",
+      "pos": "n.",
+      "meaning": "姜",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"ginger\",\"pos\":\"n.\",\"meaning\":\"姜\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: Several recognizable fresh ginger rhizomes, tan knobbly branching skin, one sliced end reveals pale yellow fibrous flesh; isolated still life on warm-white paper.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/13/1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19.webp",
+      "status": "pending",
+      "scene": "Several recognizable fresh ginger rhizomes, tan knobbly branching skin, one sliced end reveals pale yellow fibrous flesh; isolated still life on warm-white paper.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee",
+      "wordId": "dict:aerial",
+      "sourceId": "dict:aerial",
+      "word": "aerial",
+      "pos": "adj.",
+      "meaning": "空中的",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"aerial\",\"pos\":\"adj.\",\"meaning\":\"空中的\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A helicopter hovering clearly in midair high above the ground, visible space beneath it and small landscape far below, entire aircraft visible and no lettering.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/35/3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee.webp",
+      "status": "pending",
+      "scene": "A helicopter hovering clearly in midair high above the ground, visible space beneath it and small landscape far below, entire aircraft visible and no lettering.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "fbbc7ba0851f7cdde7f5982a1e8f6e5b76fa84b4f4a1a1913ef935f7d6e2ac58",
+      "wordId": "dict:gradient",
+      "sourceId": "dict:gradient",
+      "word": "gradient",
+      "pos": "n.",
+      "meaning": "倾斜度",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"gradient\",\"pos\":\"n.\",\"meaning\":\"倾斜度\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: One long sloping ramp viewed side-on, clearly rising from ground level to a higher platform; angle and steady incline easy to see, plain surrounding ground, no symbols.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/fb/fbbc7ba0851f7cdde7f5982a1e8f6e5b76fa84b4f4a1a1913ef935f7d6e2ac58.webp",
+      "status": "pending",
+      "scene": "One long sloping ramp viewed side-on, clearly rising from ground level to a higher platform; angle and steady incline easy to see, plain surrounding ground, no symbols.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d",
+      "wordId": "dict:lipstick",
+      "sourceId": "dict:lipstick",
+      "word": "lipstick",
+      "pos": "n.",
+      "meaning": "口红",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"lipstick\",\"pos\":\"n.\",\"meaning\":\"口红\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: One open lipstick tube with its classic slanted wax tip in coral red, removed cap placed beside it, unmistakable cosmetic object isolated on warm paper, no branding.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/e2/e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d.webp",
+      "status": "pending",
+      "scene": "One open lipstick tube with its classic slanted wax tip in coral red, removed cap placed beside it, unmistakable cosmetic object isolated on warm paper, no branding.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf",
+      "wordId": "dict:ignite",
+      "sourceId": "dict:ignite",
+      "word": "ignite",
+      "pos": "v.",
+      "meaning": "点燃",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"ignite\",\"pos\":\"v.\",\"meaning\":\"点燃\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A hand bringing a lit match to dry kindling, first small flame catching on the wood at the contact point, clear act of setting material alight, controlled hearth setting.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/c1/c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf.webp",
+      "status": "pending",
+      "scene": "A hand bringing a lit match to dry kindling, first small flame catching on the wood at the contact point, clear act of setting material alight, controlled hearth setting.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e",
+      "wordId": "dict:revolve",
+      "sourceId": "dict:revolve",
+      "word": "revolve",
+      "pos": "v.",
+      "meaning": "旋转",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"revolve\",\"pos\":\"v.\",\"meaning\":\"旋转\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A simple round spinning top actively revolving on its pointed tip, curved motion strokes around its body make rotation clear; one continuous view with no repeated panels or text.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/0f/0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e.webp",
+      "status": "pending",
+      "scene": "A simple round spinning top actively revolving on its pointed tip, curved motion strokes around its body make rotation clear; one continuous view with no repeated panels or text.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6",
+      "wordId": "dict:alternate",
+      "sourceId": "dict:alternate",
+      "word": "alternate",
+      "pos": "adj.",
+      "meaning": "交替的",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"alternate\",\"pos\":\"adj.\",\"meaning\":\"交替的\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A single neatly arranged row of equal red and blue wooden blocks, colors alternating red-blue-red-blue-red-blue, uniform shapes and clear repeating alternation, no text.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/7a/7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6.webp",
+      "status": "pending",
+      "scene": "A single neatly arranged row of equal red and blue wooden blocks, colors alternating red-blue-red-blue-red-blue, uniform shapes and clear repeating alternation, no text.",
+      "group": "root",
+      "claimStatus": "claimed"
+    },
+    {
+      "senseId": "bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63",
+      "wordId": "dict:contaminate",
+      "sourceId": "dict:contaminate",
+      "word": "contaminate",
+      "pos": "v.",
+      "meaning": "弄污",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"contaminate\",\"pos\":\"v.\",\"meaning\":\"弄污\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A dirty muddy boot stepping directly into a basin of clean clear water, brown muddy streaks visibly spreading from the boot and fouling the water; contamination action central.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/bf/bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63.webp",
+      "status": "pending",
+      "scene": "A dirty muddy boot stepping directly into a basin of clean clear water, brown muddy streaks visibly spreading from the boot and fouling the water; contamination action central.",
+      "group": "root",
+      "claimStatus": "claimed"
+    }
+  ],
+  "assets": [
+    {
+      "senseId": "c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3",
+      "wordId": "dict:calibre",
+      "sourceId": "dict:calibre",
+      "word": "calibre",
+      "pos": "n.",
+      "meaning": "口径",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"calibre\",\"pos\":\"n.\",\"meaning\":\"口径\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: Close view straight into the circular bore of a large clean metal tube, with a mechanical caliper physically spanning the inner diameter; diameter and measuring jaws clear, no numbers or labels, no ammunition.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/c6/c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "Close view straight into the circular bore of a large clean metal tube, with a mechanical caliper physically spanning the inner diameter; diameter and measuring jaws clear, no numbers or labels, no ammunition.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-622c2c12-e33a-419e-b980-245b879e12ea.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3.png",
+      "sourceSha256": "e178f0eaef57ed79a307729c2cc85f8b8ad3fe18afdbe0acc3d154bf4e444ea4",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3.webp",
+      "candidateSha256": "be191c8de3538b1847ae720d42200db3cf59000a592f3ac6f79cf3888a631906",
+      "generatedAt": "2026-12-04T23:10:26.456799+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：正对金属圆管孔洞，卡尺横跨内部直径，清楚强调口径；没有数字文字。",
+        "reviewedAt": "2026-12-04T23:10:37.450165+00:00",
+        "reviewer": "root",
+        "candidateSha256": "be191c8de3538b1847ae720d42200db3cf59000a592f3ac6f79cf3888a631906"
+      },
+      "independentReview": {
+        "number": 13,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/13.webp",
+        "senseId": "c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3",
+        "word": "calibre",
+        "pos": "n.",
+        "meaning": "口径",
+        "candidateSha256": "be191c8de3538b1847ae720d42200db3cf59000a592f3ac6f79cf3888a631906",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "卡尺两端抵住圆管内壁并横跨管口内部，强调内孔直径，口径这一名词可直观看出。",
+        "observation": "金属圆管正对镜头，内部横放金属卡尺，两端抵住管内壁，读作测量内径或管孔宽度。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:18:00.584515+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431715+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/c6/c6183b197e921c4b3459f28575f8d8dbe307a15f9c7f99a18a75a47df82181b3.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "be191c8de3538b1847ae720d42200db3cf59000a592f3ac6f79cf3888a631906",
+      "bytes": 51984
+    },
+    {
+      "senseId": "575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02",
+      "wordId": "dict:shear",
+      "sourceId": "dict:shear",
+      "word": "shear",
+      "pos": "n.",
+      "meaning": "修剪",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"shear\",\"pos\":\"n.\",\"meaning\":\"修剪\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A sheep shearer carefully clipping thick wool from a calm sheep using hand shears; a clearly shorn smooth patch contrasts with remaining fluffy fleece, pile of removed wool nearby.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/57/575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "A sheep shearer carefully clipping thick wool from a calm sheep using hand shears; a clearly shorn smooth patch contrasts with remaining fluffy fleece, pile of removed wool nearby.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-13bbe9f5-6a21-40cf-879f-ae6099bc1af7.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02.png",
+      "sourceSha256": "ef9a376b54725e524552fbfaa3708686a25c0058ad79d3e9c4bd47e489aa31c1",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02.webp",
+      "candidateSha256": "1bc7b157b0a7fbd487d3bb244e60cf8a83495cf3125ca708d73e8c48bf497c90",
+      "generatedAt": "2026-12-04T23:11:21.706958+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：大剪刀正在剪去绵羊身上羊毛，剪净区域与厚毛明显对照，落下羊毛可见；直接呈现修剪这一活动。",
+        "reviewedAt": "2026-12-04T23:11:31.660648+00:00",
+        "reviewer": "root",
+        "candidateSha256": "1bc7b157b0a7fbd487d3bb244e60cf8a83495cf3125ca708d73e8c48bf497c90"
+      },
+      "independentReview": {
+        "number": 9,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/09.webp",
+        "senseId": "575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02",
+        "word": "shear",
+        "pos": "n.",
+        "meaning": "修剪",
+        "candidateSha256": "1bc7b157b0a7fbd487d3bb244e60cf8a83495cf3125ca708d73e8c48bf497c90",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "剪刀正在剪羊毛，已剪光部分与厚毛部分及落毛对比清楚，表现一次修剪，吻合当前名词所指行为。",
+        "observation": "女子拿大剪刀从绵羊身上剪下羊毛，后半身已光而前半身仍厚毛，地上有成堆剪落羊毛。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:38.076947+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431705+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/57/575ce20c1559431ec947a17edac9e96d278aad19b805b1c8d2a8d6e4c3208d02.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "1bc7b157b0a7fbd487d3bb244e60cf8a83495cf3125ca708d73e8c48bf497c90",
+      "bytes": 66854
+    },
+    {
+      "senseId": "38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d",
+      "wordId": "dict:fife",
+      "sourceId": "dict:fife",
+      "word": "fife",
+      "pos": "n.",
+      "meaning": "横笛",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"fife\",\"pos\":\"n.\",\"meaning\":\"横笛\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: One traditional small wooden fife, a simple slender keyless transverse flute with six finger holes and a side blowing hole; whole instrument visible horizontally with a musician holding it sideways to the lips.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/38/38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "One traditional small wooden fife, a simple slender keyless transverse flute with six finger holes and a side blowing hole; whole instrument visible horizontally with a musician holding it sideways to the lips.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-16af4ed8-244f-40c1-8500-18ef935619fc.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d.png",
+      "sourceSha256": "5ba9e5a1cd339c5a0999b240698f264d4a4d0c7d6e25f033387bb9557c90889d",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d.webp",
+      "candidateSha256": "bb49cf04b006976952044606ccb377cc972c63964a1c4259e261e4eda6c933e4",
+      "generatedAt": "2026-12-04T23:12:12.130892+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：人物横向吹奏小型木制无键横笛，吹孔及指孔可见，典型fife器形与横吹动作相符。",
+        "reviewedAt": "2026-12-04T23:12:23.024328+00:00",
+        "reviewer": "root",
+        "candidateSha256": "bb49cf04b006976952044606ccb377cc972c63964a1c4259e261e4eda6c933e4"
+      },
+      "independentReview": {
+        "number": 14,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/14.webp",
+        "senseId": "38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d",
+        "word": "fife",
+        "pos": "n.",
+        "meaning": "横笛",
+        "candidateSha256": "bb49cf04b006976952044606ccb377cc972c63964a1c4259e261e4eda6c933e4",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "细长木制横吹笛、排列指孔与嘴部吹口清楚，军乐服装辅助横笛特征，当前名词准确。",
+        "observation": "穿红蓝旧式制服及羽毛三角帽的少年横吹细长木笛，嘴边吹口和沿管排列指孔清楚。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:18:00.584834+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431717+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/38/38cfa334da877969d8b9598de9c946bcb89c664a908adf22f3bb7d6af40a199d.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "bb49cf04b006976952044606ccb377cc972c63964a1c4259e261e4eda6c933e4",
+      "bytes": 61492
+    },
+    {
+      "senseId": "3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81",
+      "wordId": "dict:gag",
+      "sourceId": "dict:gag",
+      "word": "gag",
+      "pos": "n.",
+      "meaning": "箝口物",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"gag\",\"pos\":\"n.\",\"meaning\":\"箝口物\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A loose soft cloth gag tied across a seated adult theatrical performer mouth, knot visible at back and hands free holding the cloth ends; focus on the cloth mouth-covering object, neutral stage rehearsal and no violence or distress.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/37/3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "A loose soft cloth gag tied across a seated adult theatrical performer mouth, knot visible at back and hands free holding the cloth ends; focus on the cloth mouth-covering object, neutral stage rehearsal and no violence or distress.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-a1afe85b-a028-4c7d-8716-86d7e6695e40.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81.png",
+      "sourceSha256": "ee790f1d81c460ba95e664350f2d058b959ecb867d8f55a6342eab6275491b7c",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81.webp",
+      "candidateSha256": "b75a0873d25b7dd212e9e3ed335b560ce05f5f5534525cf9c4459839d3d15357",
+      "generatedAt": "2026-12-04T23:12:38.877675+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：宽布条横覆口部并在脑后打结，人物双手自由，塞口或箝口物的用途从位置和绑法直接可辨；无暴力伤害。",
+        "reviewedAt": "2026-12-04T23:12:47.405307+00:00",
+        "reviewer": "root",
+        "candidateSha256": "b75a0873d25b7dd212e9e3ed335b560ce05f5f5534525cf9c4459839d3d15357"
+      },
+      "independentReview": {
+        "number": 2,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/02.webp",
+        "senseId": "3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81",
+        "word": "gag",
+        "pos": "n.",
+        "meaning": "箝口物",
+        "candidateSha256": "b75a0873d25b7dd212e9e3ed335b560ce05f5f5534525cf9c4459839d3d15357",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际640图中白布横向紧绑嘴部且侧边有结，嘴被覆盖、双手拉布，箝口物本体与功能都清楚，吻合当前名词。",
+        "observation": "男子嘴上横绑着白布且侧方打结，双手拉着嘴边布条，看起来被堵住嘴或正试图取下束口布。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:14.055717+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431685+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/37/3705a69ef3f8563285b31fd0e5e99cb0f00c340c078750577d0012532df85f81.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "b75a0873d25b7dd212e9e3ed335b560ce05f5f5534525cf9c4459839d3d15357",
+      "bytes": 67100
+    },
+    {
+      "senseId": "1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19",
+      "wordId": "dict:ginger",
+      "sourceId": "dict:ginger",
+      "word": "ginger",
+      "pos": "n.",
+      "meaning": "姜",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"ginger\",\"pos\":\"n.\",\"meaning\":\"姜\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: Several recognizable fresh ginger rhizomes, tan knobbly branching skin, one sliced end reveals pale yellow fibrous flesh; isolated still life on warm-white paper.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/13/1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "Several recognizable fresh ginger rhizomes, tan knobbly branching skin, one sliced end reveals pale yellow fibrous flesh; isolated still life on warm-white paper.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-f7951833-ba1b-491f-bcbe-e3c79ef9a39f.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19.png",
+      "sourceSha256": "09732c48fe5c78d34dd1f52d9985166ace8cfe099fb7f245f462f38343539d99",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19.webp",
+      "candidateSha256": "3cc29145c7a92508a677b4cce56b0259ccd88107f0857f8644ed67f53e659458",
+      "generatedAt": "2026-12-04T23:13:01.780278+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：浅棕色多节分枝姜块与黄色纤维切面、姜片特征清楚，主体可直接认作姜。",
+        "reviewedAt": "2026-12-04T23:13:16.311263+00:00",
+        "reviewer": "root",
+        "candidateSha256": "3cc29145c7a92508a677b4cce56b0259ccd88107f0857f8644ed67f53e659458"
+      },
+      "independentReview": {
+        "number": 6,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/06.webp",
+        "senseId": "1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19",
+        "word": "ginger",
+        "pos": "n.",
+        "meaning": "姜",
+        "candidateSha256": "3cc29145c7a92508a677b4cce56b0259ccd88107f0857f8644ed67f53e659458",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "褐色不规则分节姜根、鲜黄断面和薄姜片准确呈现姜的典型形态，当前名词清楚。",
+        "observation": "完整褐色分节姜根、黄色断面和数片薄切姜片，纹理与形状典型生姜。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:25.255211+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431697+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/13/1320405129b3780ebc686e1008f6a873ed75ffc782e08bbf526926fc626d0a19.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "3cc29145c7a92508a677b4cce56b0259ccd88107f0857f8644ed67f53e659458",
+      "bytes": 48710
+    },
+    {
+      "senseId": "3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee",
+      "wordId": "dict:aerial",
+      "sourceId": "dict:aerial",
+      "word": "aerial",
+      "pos": "adj.",
+      "meaning": "空中的",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"aerial\",\"pos\":\"adj.\",\"meaning\":\"空中的\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A helicopter hovering clearly in midair high above the ground, visible space beneath it and small landscape far below, entire aircraft visible and no lettering.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/35/3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "A helicopter hovering clearly in midair high above the ground, visible space beneath it and small landscape far below, entire aircraft visible and no lettering.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-d9879805-223b-4b8a-aa0e-61025ea6dc10.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee.png",
+      "sourceSha256": "573f05ad885fca2b3b4554f51ba4581ff2b07b1d3faba26a238e9c3705ade717",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee.webp",
+      "candidateSha256": "35a8deeb1918d6e0556dad81f427f5a4788779a006fca6c0a6ecaa4ec6323b18",
+      "generatedAt": "2026-12-04T23:13:32.517727+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：旋翼中的直升机悬在高空，地面山林远在下方，机身上下有明确空域，空中的位置关系清楚。",
+        "reviewedAt": "2026-12-04T23:13:40.349108+00:00",
+        "reviewer": "root",
+        "candidateSha256": "35a8deeb1918d6e0556dad81f427f5a4788779a006fca6c0a6ecaa4ec6323b18"
+      },
+      "independentReview": {
+        "number": 7,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/07.webp",
+        "senseId": "3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee",
+        "word": "aerial",
+        "pos": "adj.",
+        "meaning": "空中的",
+        "candidateSha256": "35a8deeb1918d6e0556dad81f427f5a4788779a006fca6c0a6ecaa4ec6323b18",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "直升机明显离地悬在天空，远处地面景观建立空中位置，能直观看出空中的这一形容词关系，无需区分前进与悬停。",
+        "observation": "红白直升机在地面上方天空中，主旋翼与尾桨有旋转模糊，未见明确前进轨迹，可读飞行或悬停。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:38.076527+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431700+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/35/3516e3cd9cd1079d39f8c698710c6d79f876c540e9fe7a799a31e49c3e5c11ee.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "35a8deeb1918d6e0556dad81f427f5a4788779a006fca6c0a6ecaa4ec6323b18",
+      "bytes": 42588
+    },
+    {
+      "senseId": "e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d",
+      "wordId": "dict:lipstick",
+      "sourceId": "dict:lipstick",
+      "word": "lipstick",
+      "pos": "n.",
+      "meaning": "口红",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"lipstick\",\"pos\":\"n.\",\"meaning\":\"口红\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: One open lipstick tube with its classic slanted wax tip in coral red, removed cap placed beside it, unmistakable cosmetic object isolated on warm paper, no branding.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/e2/e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "One open lipstick tube with its classic slanted wax tip in coral red, removed cap placed beside it, unmistakable cosmetic object isolated on warm paper, no branding.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-b716bbec-1db2-4d0a-8976-7f978c6528c6.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d.png",
+      "sourceSha256": "eec41899d20624d0aaa0a89ff0e9c883acb95872589eb2a2818be9b11e0ac173",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d.webp",
+      "candidateSha256": "d1d1d7d1ed7236da9c867b90b5aff6af312a8c05df04da02c1dee1402f520c98",
+      "generatedAt": "2026-12-04T23:14:17.524362+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：红色斜切蜡芯从化妆管伸出，旁放管盖，典型口红外形醒目，无品牌文字。",
+        "reviewedAt": "2026-12-04T23:14:25.461768+00:00",
+        "reviewer": "root",
+        "candidateSha256": "d1d1d7d1ed7236da9c867b90b5aff6af312a8c05df04da02c1dee1402f520c98"
+      },
+      "independentReview": {
+        "number": 5,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/05.webp",
+        "senseId": "e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d",
+        "word": "lipstick",
+        "pos": "n.",
+        "meaning": "口红",
+        "candidateSha256": "d1d1d7d1ed7236da9c867b90b5aff6af312a8c05df04da02c1dee1402f520c98",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "开启的红色斜口膏体、旋管与旁置管盖组成口红典型外形，当前名词无歧义。",
+        "observation": "一支开启的红色口红竖立，金属旋管与深绿管盖在旁，斜切口红膏体典型。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:25.255121+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431695+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/e2/e296521074c38d775cd10c8082142e076189f5d187c76ee8927939ba58b4a64d.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "d1d1d7d1ed7236da9c867b90b5aff6af312a8c05df04da02c1dee1402f520c98",
+      "bytes": 35862
+    },
+    {
+      "senseId": "c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf",
+      "wordId": "dict:ignite",
+      "sourceId": "dict:ignite",
+      "word": "ignite",
+      "pos": "v.",
+      "meaning": "点燃",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"ignite\",\"pos\":\"v.\",\"meaning\":\"点燃\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A hand bringing a lit match to dry kindling, first small flame catching on the wood at the contact point, clear act of setting material alight, controlled hearth setting.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/c1/c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "A hand bringing a lit match to dry kindling, first small flame catching on the wood at the contact point, clear act of setting material alight, controlled hearth setting.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-d3e32aaa-812d-4a5f-a489-20367e446e39.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf.png",
+      "sourceSha256": "0e75db618556dc99211fb364f771662284385dd4c7f09c89c97f1f4104a4819a",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf.webp",
+      "candidateSha256": "b1dacddffbd8caaba079b281caf5b969aca2fbc1bda5c7125a33dec8dbaa7e24",
+      "generatedAt": "2026-12-04T23:14:42.116922+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：燃着的火柴与干木条接触，接触处木条刚起火，手部点燃动作与火焰传递清楚。",
+        "reviewedAt": "2026-12-04T23:14:51.741643+00:00",
+        "reviewer": "root",
+        "candidateSha256": "b1dacddffbd8caaba079b281caf5b969aca2fbc1bda5c7125a33dec8dbaa7e24"
+      },
+      "independentReview": {
+        "number": 4,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/04.webp",
+        "senseId": "c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf",
+        "word": "ignite",
+        "pos": "v.",
+        "meaning": "点燃",
+        "candidateSha256": "b1dacddffbd8caaba079b281caf5b969aca2fbc1bda5c7125a33dec8dbaa7e24",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际640图中燃烧火柴接触干木条，木条从接触处燃起火焰，清楚表现点燃动作，吻合当前动词。",
+        "observation": "手用燃烧火柴点着石圈内干木条，木条间黄色火焰刚燃起，是点火生火动作。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:25.254825+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431692+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/c1/c1bd9ea998d58d7bfd64bc54b40eb0e8a6cafc80a69a2d6c3bced7e35e1e5caf.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "b1dacddffbd8caaba079b281caf5b969aca2fbc1bda5c7125a33dec8dbaa7e24",
+      "bytes": 68158
+    },
+    {
+      "senseId": "0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e",
+      "wordId": "dict:revolve",
+      "sourceId": "dict:revolve",
+      "word": "revolve",
+      "pos": "v.",
+      "meaning": "旋转",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"revolve\",\"pos\":\"v.\",\"meaning\":\"旋转\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A simple round spinning top actively revolving on its pointed tip, curved motion strokes around its body make rotation clear; one continuous view with no repeated panels or text.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/0f/0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "A simple round spinning top actively revolving on its pointed tip, curved motion strokes around its body make rotation clear; one continuous view with no repeated panels or text.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-43e88e4f-10b6-4322-b331-23337d706f00.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e.png",
+      "sourceSha256": "68f2963e5861ca6631757a5e0c6a5f05aa978a772e33dca5b8bbcb1f6164a1ae",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e.webp",
+      "candidateSha256": "edd1967673670b83276f6b308fc5a9bd1206e2be32a907667c4ee739e9682dfa",
+      "generatedAt": "2026-12-04T23:15:06.025849+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：陀螺以尖端着地，环绕身体的弧线与模糊边缘明确表现绕轴旋转，不只是静置玩具。",
+        "reviewedAt": "2026-12-04T23:15:15.812806+00:00",
+        "reviewer": "root",
+        "candidateSha256": "edd1967673670b83276f6b308fc5a9bd1206e2be32a907667c4ee739e9682dfa"
+      },
+      "independentReview": {
+        "number": 12,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/12.webp",
+        "senseId": "0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e",
+        "word": "revolve",
+        "pos": "v.",
+        "meaning": "旋转",
+        "candidateSha256": "edd1967673670b83276f6b308fc5a9bd1206e2be32a907667c4ee739e9682dfa",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "陀螺尖端为中心，周围弧形运动线与旋动姿态清楚表现旋转，当前动词准确。",
+        "observation": "彩色条纹陀螺尖端落地，周围弧形运动线呈现快速旋转，主体是旋转陀螺。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:49.770562+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431712+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/0f/0f9eccf9492b3ffb2e3893c428a6b4854c9d9f5303576da2d07f26aec7e1e52e.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "edd1967673670b83276f6b308fc5a9bd1206e2be32a907667c4ee739e9682dfa",
+      "bytes": 33812
+    },
+    {
+      "senseId": "7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6",
+      "wordId": "dict:alternate",
+      "sourceId": "dict:alternate",
+      "word": "alternate",
+      "pos": "adj.",
+      "meaning": "交替的",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"alternate\",\"pos\":\"adj.\",\"meaning\":\"交替的\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A single neatly arranged row of equal red and blue wooden blocks, colors alternating red-blue-red-blue-red-blue, uniform shapes and clear repeating alternation, no text.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/7a/7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "A single neatly arranged row of equal red and blue wooden blocks, colors alternating red-blue-red-blue-red-blue, uniform shapes and clear repeating alternation, no text.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-c2a51758-d7cf-48f0-9636-d67ce58b5916.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6.png",
+      "sourceSha256": "737d784877a00125c5cd9b5b308a57a9c8e33d98846b55e2f44498fe0bd82c64",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6.webp",
+      "candidateSha256": "3e780ba83857f88afc42572a0fcfd87847956c755c1e33b79a021621669e076a",
+      "generatedAt": "2026-12-04T23:15:29.778883+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：等大红蓝方块严格红蓝红蓝交替排列，颜色交替关系不依赖文字可直接辨认。",
+        "reviewedAt": "2026-12-04T23:15:41.184751+00:00",
+        "reviewer": "root",
+        "candidateSha256": "3e780ba83857f88afc42572a0fcfd87847956c755c1e33b79a021621669e076a"
+      },
+      "independentReview": {
+        "number": 8,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/08.webp",
+        "senseId": "7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6",
+        "word": "alternate",
+        "pos": "adj.",
+        "meaning": "交替的",
+        "candidateSha256": "3e780ba83857f88afc42572a0fcfd87847956c755c1e33b79a021621669e076a",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "同形方块严格红蓝相间排列，多次重复突出了交替的规则，当前形容词清楚。",
+        "observation": "六块红蓝方块沿横向排成一列，严格红蓝红蓝红蓝相间交替。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:38.076828+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431702+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/7a/7a0546f6829c6e3a9e6287659dd2e974621716f2c09a499021dbbcab687f38e6.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "3e780ba83857f88afc42572a0fcfd87847956c755c1e33b79a021621669e076a",
+      "bytes": 22554
+    },
+    {
+      "senseId": "bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63",
+      "wordId": "dict:contaminate",
+      "sourceId": "dict:contaminate",
+      "word": "contaminate",
+      "pos": "v.",
+      "meaning": "弄污",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"contaminate\",\"pos\":\"v.\",\"meaning\":\"弄污\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A dirty muddy boot stepping directly into a basin of clean clear water, brown muddy streaks visibly spreading from the boot and fouling the water; contamination action central.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/bf/bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63.webp",
+      "status": "reviewed_and_embedded",
+      "scene": "A dirty muddy boot stepping directly into a basin of clean clear water, brown muddy streaks visibly spreading from the boot and fouling the water; contamination action central.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-8f756054-a58c-4067-917a-86a78fa3ee0e.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63.png",
+      "sourceSha256": "8ea5cb2646dba40ba9bcbde1540e7bac8e2b220cd0a0424f2fee257e7a20ede8",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63.webp",
+      "candidateSha256": "b85295071b0d152e2606e62f5edfe126e0b13a54fcf0d565ac23de83d574fec7",
+      "generatedAt": "2026-12-04T23:15:56.673411+00:00",
+      "reviewed": true,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：泥靴踩入盆内清水，褐色污泥从鞋面向水中扩散，清水正被弄污的动作因果明显。",
+        "reviewedAt": "2026-12-04T23:16:13.974192+00:00",
+        "reviewer": "root",
+        "candidateSha256": "b85295071b0d152e2606e62f5edfe126e0b13a54fcf0d565ac23de83d574fec7"
+      },
+      "independentReview": {
+        "number": 15,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/15.webp",
+        "senseId": "bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63",
+        "word": "contaminate",
+        "pos": "v.",
+        "meaning": "弄污",
+        "candidateSha256": "b85295071b0d152e2606e62f5edfe126e0b13a54fcf0d565ac23de83d574fec7",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "泥靴踩进浅蓝清水，褐色污泥从靴周扩散并使水混浊，弄污动作及对象关系明确。",
+        "observation": "泥泞靴子踩进原本浅蓝的水盆，褐色泥污在水中扩散，清水变浑浊。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:18:00.584947+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431719+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "savedPath": "public/images/words/bf/bf85c74ca9bede69a5ea6325684e88d3b4f4b4013ef4085936afb4d000af8c63.webp",
+      "reviewedAt": "2026-12-04T23:19:24.787066+00:00",
+      "sha256": "b85295071b0d152e2606e62f5edfe126e0b13a54fcf0d565ac23de83d574fec7",
+      "bytes": 71946
+    }
+  ],
+  "candidates": [
+    {
+      "senseId": "2bdabfdb05c7de0ff43e9fc7f4a98b37ea366a9dd893a8b9895c5a4a4f293216",
+      "wordId": "dict:transcribe",
+      "sourceId": "dict:transcribe",
+      "word": "transcribe",
+      "pos": "v.",
+      "meaning": "抄写",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"transcribe\",\"pos\":\"v.\",\"meaning\":\"抄写\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A person carefully copying the visible shapes from one open handwritten page onto a second sheet using a pen. Both pages show matching abstract nonalphabetic marks only, no readable letters. The act of copying the original is clear.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/2b/2bdabfdb05c7de0ff43e9fc7f4a98b37ea366a9dd893a8b9895c5a4a4f293216.webp",
+      "status": "pending_visual_revision",
+      "scene": "A person carefully copying the visible shapes from one open handwritten page onto a second sheet using a pen. Both pages show matching abstract nonalphabetic marks only, no readable letters. The act of copying the original is clear.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-5519a0be-8a59-4113-b372-335e6150530c.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/2bdabfdb05c7de0ff43e9fc7f4a98b37ea366a9dd893a8b9895c5a4a4f293216.png",
+      "sourceSha256": "e4649794e1dae603fb19b0d697ed535325bb4c54a139acd7f89c37f480b039fc",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/2bdabfdb05c7de0ff43e9fc7f4a98b37ea366a9dd893a8b9895c5a4a4f293216.webp",
+      "candidateSha256": "c339c60029a6618d4a43535497d16a736cfd4910edf559d50120a60f6cca3cd4",
+      "generatedAt": "2026-12-04T23:10:03.231698+00:00",
+      "reviewed": false,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看640图：人物正在参照左侧书页在右纸复制相同图形序列，源页与新页匹配且笔尖接续首行，能直接看出抄写；无可读文字。",
+        "reviewedAt": "2026-12-04T23:10:11.470772+00:00",
+        "reviewer": "root",
+        "candidateSha256": "c339c60029a6618d4a43535497d16a736cfd4910edf559d50120a60f6cca3cd4"
+      },
+      "independentReview": {
+        "number": 1,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/01.webp",
+        "senseId": "2bdabfdb05c7de0ff43e9fc7f4a98b37ea366a9dd893a8b9895c5a4a4f293216",
+        "word": "transcribe",
+        "pos": "v.",
+        "meaning": "抄写",
+        "candidateSha256": "c339c60029a6618d4a43535497d16a736cfd4910edf559d50120a60f6cca3cd4",
+        "actuallyViewed": true,
+        "passed": false,
+        "reason": "实际640图是对照几何装饰图案照画，图片首先传达临摹图案；当前transcribe v.抄写所需文字或书写内容不可辨，不能仅凭图排除绘画，保留视觉修订。",
+        "observation": "女子对照打开书本中的波浪、尖角、螺旋及点状图案，在纸上用笔逐样照画，书和纸上的图案相同。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:14.055284+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431491+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "holdReason": "Conservative intersection: generator: 实际查看640图：人物正在参照左侧书页在右纸复制相同图形序列，源页与新页匹配且笔尖接续首行，能直接看出抄写；无可读文字。; independent: 实际640图是对照几何装饰图案照画，图片首先传达临摹图案；当前transcribe v.抄写所需文字或书写内容不可辨，不能仅凭图排除绘画，保留视觉修订。"
+    },
+    {
+      "senseId": "01d814ee9b42bb6c720c17045d6668169173eb7f6358424470103674bc39be10",
+      "wordId": "dict:bony",
+      "sourceId": "dict:bony",
+      "word": "bony",
+      "pos": "adj.",
+      "meaning": "如骨的",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"bony\",\"pos\":\"adj.\",\"meaning\":\"如骨的\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A very thin elderly hand with prominently visible knuckles, tendons and bony contours, natural respectful appearance, no injury, close view centered on the bone-like angular shapes.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/01/01d814ee9b42bb6c720c17045d6668169173eb7f6358424470103674bc39be10.webp",
+      "status": "pending_visual_revision",
+      "scene": "A very thin elderly hand with prominently visible knuckles, tendons and bony contours, natural respectful appearance, no injury, close view centered on the bone-like angular shapes.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-e6fb1c21-6190-4432-a11e-40128618a236.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/01d814ee9b42bb6c720c17045d6668169173eb7f6358424470103674bc39be10.png",
+      "sourceSha256": "0339c2254b78595f869d8e0f72ea80aaa18bf650d9a17c8831851c191d37d0cd",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/01d814ee9b42bb6c720c17045d6668169173eb7f6358424470103674bc39be10.webp",
+      "candidateSha256": "09e976338936a59c9e0c439763b75e4f26c7600ff5979ea07f11180f444dd789",
+      "generatedAt": "2026-12-04T23:10:51.651553+00:00",
+      "reviewed": false,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：手部极瘦，骨节与掌骨轮廓突出、棱角清楚，骨感外形直接可见，符合如骨的性质。",
+        "reviewedAt": "2026-12-04T23:10:59.922220+00:00",
+        "reviewer": "root",
+        "candidateSha256": "09e976338936a59c9e0c439763b75e4f26c7600ff5979ea07f11180f444dd789"
+      },
+      "independentReview": {
+        "number": 11,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/11.webp",
+        "senseId": "01d814ee9b42bb6c720c17045d6668169173eb7f6358424470103674bc39be10",
+        "word": "bony",
+        "pos": "adj.",
+        "meaning": "如骨的",
+        "candidateSha256": "09e976338936a59c9e0c439763b75e4f26c7600ff5979ea07f11180f444dd789",
+        "actuallyViewed": true,
+        "passed": false,
+        "reason": "实际640图首先突出老手的皱纹和皮下血管，兼有瘦削骨节，但如骨的质地或形状没有独立区分线索，容易误认vein或老年手，保留精确形容词复核。",
+        "observation": "一只衰老瘦削的手背近景，蓝灰色血管在皮下弯曲突出，皱纹、骨节与手指清晰。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:49.770477+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431710+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "holdReason": "Conservative intersection: generator: 实际查看返回原图：手部极瘦，骨节与掌骨轮廓突出、棱角清楚，骨感外形直接可见，符合如骨的性质。; independent: 实际640图首先突出老手的皱纹和皮下血管，兼有瘦削骨节，但如骨的质地或形状没有独立区分线索，容易误认vein或老年手，保留精确形容词复核。"
+    },
+    {
+      "senseId": "f91ed482232ecbfcd0446f0c69838410dba02ed4aa8b42083488f66f3c7733fe",
+      "wordId": "dict:erection",
+      "sourceId": "dict:erection",
+      "word": "erection",
+      "pos": "n.",
+      "meaning": "直立",
+      "stageId": "cet4",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"erection\",\"pos\":\"n.\",\"meaning\":\"直立\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: A single tall wooden post standing perfectly upright on a flat horizontal base, entire vertical post visible alongside a person for scale; focus on the condition of standing erect, no writing.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/f9/f91ed482232ecbfcd0446f0c69838410dba02ed4aa8b42083488f66f3c7733fe.webp",
+      "status": "pending_visual_revision",
+      "scene": "A single tall wooden post standing perfectly upright on a flat horizontal base, entire vertical post visible alongside a person for scale; focus on the condition of standing erect, no writing.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-b5de7bdd-3300-40e0-8158-123f120e380e.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/f91ed482232ecbfcd0446f0c69838410dba02ed4aa8b42083488f66f3c7733fe.png",
+      "sourceSha256": "0de20d9bf73a7e90bfd26e75886d864e152a808544b4153205085e917e666106",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/f91ed482232ecbfcd0446f0c69838410dba02ed4aa8b42083488f66f3c7733fe.webp",
+      "candidateSha256": "dcc57697765317927d0621bff24123b1c431c8f235b473a7a725d86ada81bd5a",
+      "generatedAt": "2026-12-04T23:11:46.979806+00:00",
+      "reviewed": false,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": false,
+        "reason": "实际查看返回原图：画面主要是人物站在一根木柱旁，虽木柱竖直，但孤立看图容易只读成柱子或高，不能可靠突出直立状态这一义项；保留待修订。",
+        "reviewedAt": "2026-12-04T23:11:55.865720+00:00",
+        "reviewer": "root",
+        "candidateSha256": "dcc57697765317927d0621bff24123b1c431c8f235b473a7a725d86ada81bd5a"
+      },
+      "independentReview": {
+        "number": 10,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/10.webp",
+        "senseId": "f91ed482232ecbfcd0446f0c69838410dba02ed4aa8b42083488f66f3c7733fe",
+        "word": "erection",
+        "pos": "n.",
+        "meaning": "直立",
+        "candidateSha256": "dcc57697765317927d0621bff24123b1c431c8f235b473a7a725d86ada81bd5a",
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "细长木柱竖直立于地面且成人旁立参照，垂直站立状态明确，当前直立名词可理解。",
+        "observation": "一根细长圆木柱竖直立在草地，旁边站着成人作高度参照，木柱比人高出明显。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:49.770231+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431707+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "holdReason": "Conservative intersection: generator: 实际查看返回原图：画面主要是人物站在一根木柱旁，虽木柱竖直，但孤立看图容易只读成柱子或高，不能可靠突出直立状态这一义项；保留待修订。; independent: 细长木柱竖直立于地面且成人旁立参照，垂直站立状态明确，当前直立名词可理解。"
+    },
+    {
+      "senseId": "fbbc7ba0851f7cdde7f5982a1e8f6e5b76fa84b4f4a1a1913ef935f7d6e2ac58",
+      "wordId": "dict:gradient",
+      "sourceId": "dict:gradient",
+      "word": "gradient",
+      "pos": "n.",
+      "meaning": "倾斜度",
+      "stageId": "cet6",
+      "curated": false,
+      "prompt": "Use case: scientific-educational\nAsset type: one square illustration for an English vocabulary memory card.\nExact target sense: {\"word\":\"gradient\",\"pos\":\"n.\",\"meaning\":\"倾斜度\"}.\nPrimary request: depict only this part of speech and Chinese meaning, never another sense of the spelling.\nSubject: a recognizable object for a concrete noun; an unmistakable action for a verb; a specific visible property for an adjective. For abstract meanings and function words, use a concrete, neutral everyday vignette that demonstrates the precise relationship or concept. Do not substitute a generic decorative picture. If the supplied sense cannot be represented accurately, flag it for human review before generation.\nStyle/medium: hand-painted gouache with subtle colored-pencil texture on warm off-white paper, matching the existing garden vocabulary illustrations.\nComposition: one clear subject or tightly related scene centered within the middle 70 percent, generous empty space, fully visible and legible on a small card. Soft daylight, natural muted green, blue and coral as appropriate.\nConstraints: no letters, numbers, written labels, logos, watermarks, borders or card UI; no unrelated objects; no generic stock icon.\nSpecific visual scene for this exact sense: One long sloping ramp viewed side-on, clearly rising from ground level to a higher platform; angle and steady incline easy to see, plain surrounding ground, no symbols.\nDeliver one independent square image. The picture must communicate this exact sense without any written words or labels.",
+      "desiredAssetPath": "public/images/words/fb/fbbc7ba0851f7cdde7f5982a1e8f6e5b76fa84b4f4a1a1913ef935f7d6e2ac58.webp",
+      "status": "pending_visual_revision",
+      "scene": "One long sloping ramp viewed side-on, clearly rising from ground level to a higher platform; angle and steady incline easy to see, plain surrounding ground, no symbols.",
+      "group": "root",
+      "claimStatus": "claimed",
+      "source": "/Users/huangjiabao/.codex/generated_images/01a2434c-c7e5-7912-91b9-c0c1de77d3ac/exec-50828a27-54ee-424f-a405-1c52aeb94354.png",
+      "originalLocalPath": "output/imagegen/batch-20261204-230617/root/raw/fbbc7ba0851f7cdde7f5982a1e8f6e5b76fa84b4f4a1a1913ef935f7d6e2ac58.png",
+      "sourceSha256": "c863d4303e88b4e823dbe871d508684b7d251f798398fcbb227a0a9e1a14c471",
+      "candidatePath": "output/imagegen/batch-20261204-230617/root/fbbc7ba0851f7cdde7f5982a1e8f6e5b76fa84b4f4a1a1913ef935f7d6e2ac58.webp",
+      "candidateSha256": "907c768510954b18d68eafc9313f44029583f0468304d04325ada18528442e23",
+      "generatedAt": "2026-12-04T23:13:55.423826+00:00",
+      "reviewed": false,
+      "generatorReview": {
+        "actuallyViewed": true,
+        "passed": true,
+        "reason": "实际查看返回原图：连续坡面从地面匀速升到高台，侧视三角轮廓直接显示倾斜度，主体简单无文字。",
+        "reviewedAt": "2026-12-04T23:14:03.650821+00:00",
+        "reviewer": "root",
+        "candidateSha256": "907c768510954b18d68eafc9313f44029583f0468304d04325ada18528442e23"
+      },
+      "independentReview": {
+        "number": 3,
+        "path": "/Users/huangjiabao/GitHub/brclio-lingotiles/output/imagegen/batch-20261204-230617/blind-root/03.webp",
+        "senseId": "fbbc7ba0851f7cdde7f5982a1e8f6e5b76fa84b4f4a1a1913ef935f7d6e2ac58",
+        "word": "gradient",
+        "pos": "n.",
+        "meaning": "倾斜度",
+        "candidateSha256": "907c768510954b18d68eafc9313f44029583f0468304d04325ada18528442e23",
+        "actuallyViewed": true,
+        "passed": false,
+        "reason": "实际640图只有单个红色坡道与高台，能读出斜坡，但缺少角度或陡缓比较来突出倾斜度这一量，容易误认ramp，当前精确名词待修订。",
+        "observation": "红色实心斜坡从左侧地面渐升至右侧高平台，斜面及高度差清楚，形似坡道。",
+        "reviewer": "a",
+        "observedAt": "2026-12-04T23:17:14.055901+00:00",
+        "reviewedAt": "2026-12-04T23:18:36.431689+00:00",
+        "reportPath": "output/imagegen/batch-20261204-230617/cross-review-root.json"
+      },
+      "holdReason": "Conservative intersection: generator: 实际查看返回原图：连续坡面从地面匀速升到高台，侧视三角轮廓直接显示倾斜度，主体简单无文字。; independent: 实际640图只有单个红色坡道与高台，能读出斜坡，但缺少角度或陡缓比较来突出倾斜度这一量，容易误认ramp，当前精确名词待修订。"
+    }
+  ],
+  "ungenerated": [],
+  "toolFailures": [],
+  "pendingSenseReviews": [
+    {
+      "senseId": "2c94f8f62d4f18777e51d155e6519be2e46a96240f4823dbb581fafa4c931c80",
+      "word": "nome",
+      "pos": "n.",
+      "meaning": "省",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6ff2facd75118e65b069198cab71f6c600822b0926a824243430230399f2bba1",
+      "word": "sensibly",
+      "pos": "adv.",
+      "meaning": "容易感知地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "22b04cc0d722613ce27d3bfbb7c57a5524cd7ec9a87a8b55697f92092e361654",
+      "word": "noteworthy",
+      "pos": "adj.",
+      "meaning": "值得注目的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f940e247cca488452d8568bb3e3cd0527ceb3b6fc3aee816e2e9ad2bfafd88a3",
+      "word": "sinus",
+      "pos": "n.",
+      "meaning": "窦",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "3d80d518e89df8f92ced9118e86873065966f1da9a1c5abf029ab041b468cf7f",
+      "word": "override",
+      "pos": "v.",
+      "meaning": "推翻",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2751cd3c563be3b1910de04238cc9ec613f1a54e4141936166fd7cdfb561c5d8",
+      "word": "sealed",
+      "pos": "adj.",
+      "meaning": "未知的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "feea0dca78b7588f777aedb60cd3d751961dfd1151a03f3d5d4d5af99d31b214",
+      "word": "hectic",
+      "pos": "adj.",
+      "meaning": "脸上发红",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "392b313c95919064ba56dfb4241c5918e13dc7acee448e05bdc5ebd4e98b11dd",
+      "word": "dealership",
+      "pos": "n.",
+      "meaning": "代理权",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "50b3c8c4d6f135b64e4b1a345ec027b650f2c8d88013d1999aaabb6d873bd872",
+      "word": "caffeine",
+      "pos": "n.",
+      "meaning": "咖啡因",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "285f9828c01aab5b7c101fe1476350689fed4f748f748c59e49cea873d371b56",
+      "word": "locus",
+      "pos": "n.",
+      "meaning": "轨迹",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "37331f40ea15983d9cb1dc4f129995f553b5e2014b4b54b94a9cf15ec04ee799",
+      "word": "anthem",
+      "pos": "n.",
+      "meaning": "圣歌",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "89a43cc109abb99badf6670814e44d78c51fea69a922bd1a1f140182f64f27d0",
+      "word": "assured",
+      "pos": "adj.",
+      "meaning": "确定的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e3ed9f757fb2c08980116f20805ff05e43d90672fec1945bfd1537fdf9a2e1ee",
+      "word": "biotechnology",
+      "pos": "n.",
+      "meaning": "生物工艺学",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "62500a49666cf843a364ef9b9fe9476726aa6ac23587e3865c64a4ac2ea4c3dd",
+      "word": "grossly",
+      "pos": "adv.",
+      "meaning": "非常",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2db0e7aef13fb8877ad9b1694d4f00bc0672f42ac5c6e3238d56ebdeed64511b",
+      "word": "billionaire",
+      "pos": "n.",
+      "meaning": "亿万富翁",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ec0cd621b2132b5dbef41f43a2a8a59aa83cdb9d2dfb54351e1d113fc5969c31",
+      "word": "skyline",
+      "pos": "n.",
+      "meaning": "天涯",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ce31ddf1e138851ca2edda1c8ba0b502d590daf8ea05dbcf11f4c153e3eec501",
+      "word": "acutely",
+      "pos": "adv.",
+      "meaning": "尖锐地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2819a915c91a6b7c13014958ee72f97b629a0b9954ca0b921c3a23a4c3701189",
+      "word": "exceedingly",
+      "pos": "adv.",
+      "meaning": "极端地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6e3c06f6d0ae1331ee1d20eb68eeb5a1feb66f2ca6aa45e98ee641d56c067e4d",
+      "word": "perverse",
+      "pos": "adj.",
+      "meaning": "乖张的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ab383da30935beb864d0fab94d132d81d9bf1690b1817f410ba2eecd7be6e50a",
+      "word": "rum",
+      "pos": "n.",
+      "meaning": "朗姆酒",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "b74ce984994c198ef9ff951f33429420817395a12355cb8cd168077c8c65affc",
+      "word": "marginally",
+      "pos": "adv.",
+      "meaning": "记在页边",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e629184443e4a8b3fd1acdf97b5ee85e4a06c965a52bece1f0a52a655198d19a",
+      "word": "usefully",
+      "pos": "adv.",
+      "meaning": "有效地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "cc6ec865943bcab80781464df51dccc3297b3e8b19104ff0d7baf2ba4a2e6b24",
+      "word": "bilingual",
+      "pos": "adj.",
+      "meaning": "双语的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2abb81c2d9fec9812bfa91b1612a9805d669f366315bea178a71a6efb1f48b4c",
+      "word": "offending",
+      "pos": "adj.",
+      "meaning": "不愉快的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "aa0de2ffc4689e501d9530fa2619eaf2177576ae9b2bd0f0bf25c09238eb9320",
+      "word": "chlorine",
+      "pos": "n.",
+      "meaning": "氯",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9d567d213f43720cde3a70d37933c69faa62e6384eafae6e1369d2c42b3c5a14",
+      "word": "sulfur",
+      "pos": "n.",
+      "meaning": "硫",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e6dd75594c4ab43fce98f0ec3174e6f582eac3bd9f343b9867a4728a98d489cf",
+      "word": "sane",
+      "pos": "adj.",
+      "meaning": "神智健全的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "a1db5a9f792b142f8ec834c0c01d3be463c43443e1473df1578028d1c116f7d2",
+      "word": "favourably",
+      "pos": "adv.",
+      "meaning": "顺利地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "accc4bcb3f0a40cd4822dbabf49a400a2627e249e6eb844100ef5c4d70cd4394",
+      "word": "hugely",
+      "pos": "adv.",
+      "meaning": "巨大地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "25b643a1d05c70202e39860340efbeb6ccc63d7732d0fb37d3b6b15b95415cc1",
+      "word": "hindsight",
+      "pos": "n.",
+      "meaning": "枪的表尺",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "43b5c52c30c87dfa4bc3a55ec4c96875c67c7d4f8ff080830dec67fff0e79d95",
+      "word": "subtly",
+      "pos": "adv.",
+      "meaning": "敏锐地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e9b23cc59ef879ad70165a53c43e12e766215a441ee06e824a60b77efb7c2702",
+      "word": "containment",
+      "pos": "n.",
+      "meaning": "抑制",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "83fc4f8ef06c6230c39d89b8068f27685fe4f8398624819d7553628941ef7865",
+      "word": "erratic",
+      "pos": "n.",
+      "meaning": "古怪的人",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "dcf0fe57aa7f9f32a92089da04792c26912a802c85d263eddf4af2aa08ae83c0",
+      "word": "decency",
+      "pos": "n.",
+      "meaning": "得体",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f30a3a3e40d742800961e0311f82c6046b74afe1fecc7878c7e81d76d0adf711",
+      "word": "countryman",
+      "pos": "n.",
+      "meaning": "同胞",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "47d3d0e8d1269438f8cfe81fe2bb814659adf51e432955eadca9d49d835de09c",
+      "word": "misguided",
+      "pos": "adj.",
+      "meaning": "被误导的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "94376d19a41a0b092721a31f6170d1652c16e31e0c5382f775ace37af1fa74c3",
+      "word": "incarnation",
+      "pos": "n.",
+      "meaning": "典型",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "35b7dd74969dc73969264206cf1792633dd5e16e59e78e32fb653ba8d111d74d",
+      "word": "remotely",
+      "pos": "adv.",
+      "meaning": "极小地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9c444b520d491f7acd5f4cc2982500b29ad82f2555f74cb69efd7f76334ecb0c",
+      "word": "pessimistic",
+      "pos": "adj.",
+      "meaning": "悲观的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "554b5901023242f7ee30058c06f010df444d0bf8f6462c914c2a73616315adfd",
+      "word": "incompetence",
+      "pos": "n.",
+      "meaning": "不胜任",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "7a93e0060262522b784399390aa35beee6fbf2e35cca9b2866a8e354e78bb1a3",
+      "word": "poisoning",
+      "pos": "n.",
+      "meaning": "中毒",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "3d73ffe73447937ce20417536009e7883e513b9e072c58f350a10041439f49af",
+      "word": "distressing",
+      "pos": "adj.",
+      "meaning": "使痛苦的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "b378f0e3b228475b298a1bffbd2077338f95120ce48020cefe474a43e554dc6c",
+      "word": "defiance",
+      "pos": "n.",
+      "meaning": "蔑视",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "79456b53db5c301fb90e181e453e02185ad2d3e7a13aa160a8572e599ba3f5da",
+      "word": "modernist",
+      "pos": "n.",
+      "meaning": "现代主义者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e35567c4cba2d6db9a3fdab7d07657473aec990a9e23837b914a3612532c8289",
+      "word": "inauguration",
+      "pos": "n.",
+      "meaning": "总统就职",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "eda376d44bdfd23a6bf01f13fc5e3c7dbed0e1749d8664d737b243708e4ab69f",
+      "word": "ploy",
+      "pos": "n.",
+      "meaning": "手段",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "a1d37b4683a5beb48212fe68edc444841007b0415f29c548cff0443674d3e2d5",
+      "word": "whim",
+      "pos": "n.",
+      "meaning": "一时的兴致",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "5ce52ffea3bd9208230cf32f870206d0cbfb81375bdef67fee6d75d49cc448da",
+      "word": "meager",
+      "pos": "adj.",
+      "meaning": "质量差的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "07e5f1dd914e55e8e64a06a5ab927b8d8b9fb1313f0676824e51b70697989a44",
+      "word": "conceivable",
+      "pos": "adj.",
+      "meaning": "想得到的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "4ee22a529016efed1cf99eadaa1e500a44f6e31d5037743c904330a1567e6a81",
+      "word": "terrestrial",
+      "pos": "n.",
+      "meaning": "地球上的人",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "003659c541de5f359078655d2e41b69ad11161806d3408aad5df73f315729449",
+      "word": "disposable",
+      "pos": "adj.",
+      "meaning": "可任意处理的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f3fff143adc1e15727cc6fd9e8191fb2c0aa8673165fdbe94e7e499dac048dfc",
+      "word": "statistic",
+      "pos": "n.",
+      "meaning": "统计量",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "317477287a182c7a319dd154aef168926292feaa105c73f4821405899ae8d7eb",
+      "word": "managed",
+      "pos": "adj.",
+      "meaning": "与中央化计划及管制有关的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "4692bc1a92550cdd1970df6948e44b2bfabe1fa8211a5ff657733a14f23e52ad",
+      "word": "sidebar",
+      "pos": "n.",
+      "meaning": "其他选项",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f2316041fe3cab58d24729abdf5414984cfabf1d8e025f5da6258ce4e497f8a9",
+      "word": "unto",
+      "pos": "prep.",
+      "meaning": "到",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "77063706078b169c8fda15b28fdb056f9b118fb28cf6214e61736b4954c64851",
+      "word": "flair",
+      "pos": "n.",
+      "meaning": "鉴别力",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "b32f4cc9ed09d664aa6ac4a56f3f5c13f27ca8dc6fc4cf7601b95d591b30bae6",
+      "word": "savvy",
+      "pos": "v.",
+      "meaning": "理解",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "7b39eca057adfcce0f96c0299ae93d3d5d60503e8e9c0e023fe125b38cb19c86",
+      "word": "improbable",
+      "pos": "adj.",
+      "meaning": "不大可能的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "7253f58648325d485ab66d1419613ad5b0bee5560796268e3ea919106ed71ce6",
+      "word": "precursor",
+      "pos": "n.",
+      "meaning": "先驱者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f396863c376d7c42dfbfefb75525564d747a4fca7ad325e26b907c6e73790e8c",
+      "word": "marketer",
+      "pos": "n.",
+      "meaning": "赶集者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "dbaf66c21cb4005b7ab5304e9db7e9d64dbd0b48af4fe0780fdaf79fa67d87bc",
+      "word": "conclusive",
+      "pos": "adj.",
+      "meaning": "决定性的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "4a7accb13d82915fed64cc4dcc62bf5bff5aeb13ba6dae0baf6701b98c05116c",
+      "word": "rented",
+      "pos": "adj.",
+      "meaning": "租用的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e082c59b9833f7dca8f4b4a432fa1e29738334dd630c9743c8a06d25e48c0fa4",
+      "word": "trafficking",
+      "pos": "n.",
+      "meaning": "非法交易",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "0fb8b94752d103a1330359f56f9db28e5deb6a8bb59309a5f1d8e41454ee7bda",
+      "word": "placing",
+      "pos": "n.",
+      "meaning": "出盘",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "946725b7e017c3b6d54147d6704a637be6d27f4f680fa599c17aa00e7f499719",
+      "word": "pedigree",
+      "pos": "n.",
+      "meaning": "血统",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2d5c9ec90df5116aa77cfdb6d1bd85ad2fdd54da5c7cc439a4d31c549bc6c0a4",
+      "word": "coaster",
+      "pos": "n.",
+      "meaning": "沿海航行者/贸易者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f5c85b26af9649466019a4e6a01fbcdb62f5f9932c420191fa2d9b8d2c3496d4",
+      "word": "brew",
+      "pos": "n.",
+      "meaning": "酿造酒",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "7c44c1d693359d828d38093ea5c8694833f5c6b3f9cda63513533a85967cd4de",
+      "word": "vinyl",
+      "pos": "n.",
+      "meaning": "乙烯基",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "95cda35be67043aff602b4e69ad47bed729f1a1f428b6ab214b0e1986ed9651a",
+      "word": "arousal",
+      "pos": "n.",
+      "meaning": "奋发",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6dbc48bc5290d0a5f48423583f78734b78e3916583d85455c7d9e360f6c05ea3",
+      "word": "mileage",
+      "pos": "n.",
+      "meaning": "英里数",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "5136a83331a09b835b536b0b0d32a4f0b42d2b00b84e75e4bdb519ecb92280d1",
+      "word": "afield",
+      "pos": "adv.",
+      "meaning": "离开着",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "049efe0759b450f0de169f997f57db109e2e27c857787dcefe3a6ba5a8520bc3",
+      "word": "eclectic",
+      "pos": "n.",
+      "meaning": "折衷主义者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "7be940f05b2456b701d9f91b41982c43c6fb260a0522b925bbfef0a3bf9e9fd3",
+      "word": "credentials",
+      "pos": "n.",
+      "meaning": "信任状",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f39827d715e4b82dc3174f7b431663ad9de9898e26da67e02b381b8149f56b6f",
+      "word": "prom",
+      "pos": "n.",
+      "meaning": "音乐会",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "3238f2f41fc38502c43def862e96b41f3090739af7077f3b9f7e3943dc98a5b0",
+      "word": "motivated",
+      "pos": "adj.",
+      "meaning": "有动机的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "b815f3ac381912e0d54bdd1f87f568326e3e283e89588df479a80c596da6e9e9",
+      "word": "pundit",
+      "pos": "n.",
+      "meaning": "学者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "08894846452baae40e083d672419cdbbdf49ff45abb579f6934e1887736276b5",
+      "word": "lastly",
+      "pos": "adv.",
+      "meaning": "最后",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "84042a772f020ac140116c0534252103bb827879e4606e7068f9ab3a265eb291",
+      "word": "uniformed",
+      "pos": "adj.",
+      "meaning": "使成一样",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "511d7b2f3aefcb84a8dbe50b0b819f93f39944570541954790327778900e4429",
+      "word": "squarely",
+      "pos": "adv.",
+      "meaning": "干脆地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "601f4e8647b526490cf7d892ae504bc7e28e3f04bbc97e6a92b4e0d0ac5be4c1",
+      "word": "illegitimate",
+      "pos": "adj.",
+      "meaning": "不法的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "47a8808e3c44d720d3fc8755ef412d1e45d1eb9ca84077a9332b45947fbcfad2",
+      "word": "timeless",
+      "pos": "adj.",
+      "meaning": "无时间限制的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "858674394e1afa30686065a7597fc3265750f1b2b52d04f1f8a3e819d3cf237f",
+      "word": "berth",
+      "pos": "n.",
+      "meaning": "船岸之间的水区",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "60b884902089df2149ad2a946bee946690a94e5e92f9d1bda21a5ddad2f6c62c",
+      "word": "platinum",
+      "pos": "n.",
+      "meaning": "白金",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d7f299b1479daef674f539a7f3b00ef5206eecdd350d9bc3fa141782abae75e7",
+      "word": "postseason",
+      "pos": "n.",
+      "meaning": "赛季后",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d1b68868a17c6382a5af9dd5e130257ddff6b5a19cb74055b30e00f973d7f1c9",
+      "word": "unsuccessfully",
+      "pos": "adv.",
+      "meaning": "无用",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e7fb1dd8aa381e4f39792f6ea2f1a89f9642efbd45f3fed7ee453f3b04ce2a99",
+      "word": "seminary",
+      "pos": "n.",
+      "meaning": "神学院",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "515466cc4db4a5a05d8dff115acb541d84bc2f7ab8fbb80fcfeb08a11b3cac2c",
+      "word": "fatality",
+      "pos": "n.",
+      "meaning": "不幸",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9b27d9b4eb9b1e43ff8a80c57420c77601471b2966cc2776bba8c45ba1eb94e2",
+      "word": "rigour",
+      "pos": "n.",
+      "meaning": "严格",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c917eecd45ec95237569ac04c3549cb62cab4f2134e34e5903be6c9b76605207",
+      "word": "uninsured",
+      "pos": "adj.",
+      "meaning": "未保过险的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "59a35d0682b27d620a659aa34838192f62df06db9d85f9628196fb59d45bc181",
+      "word": "quarterly",
+      "pos": "adj.",
+      "meaning": "季度的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "1cfe33f8e28a18896a92c62b55c51790aaea05ef7674f996bbfc21d1d30681a1",
+      "word": "bidding",
+      "pos": "n.",
+      "meaning": "命令",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "fe041d78f65f0086e894317b236c110047ba0570fafaaa73bd3b9136d104b933",
+      "word": "foreseeable",
+      "pos": "adj.",
+      "meaning": "可预知的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "828262eabaf1cf7de55710d4c7a0a0aa8a24be682300c2dc049238cfb8f90a74",
+      "word": "en",
+      "pos": "n.",
+      "meaning": "半方",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9faad433733705f725587344ea2ead4db3e8239ad8ab5d572379ce4ee5ff2605",
+      "word": "locale",
+      "pos": "n.",
+      "meaning": "现场",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e957d7d05f287cc6520f268f6ed7e5ee8397a42090b24d7439cadd2a8c378918",
+      "word": "cynicism",
+      "pos": "n.",
+      "meaning": "犬儒主义",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "34d368040cb7c19a7aa15d3b4c3b711e663e5cdd55bd02613e9ef249f4fe5d20",
+      "word": "faithfully",
+      "pos": "adv.",
+      "meaning": "忠实地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "4a5462423bb6498947c43d51cc3ad5dbee586264b13ba96f84c68e9d24c4f600",
+      "word": "tenet",
+      "pos": "n.",
+      "meaning": "信条",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d430fab3687143f36dc86f89eb5d520164587c15db436fb914bc57ed65341ca8",
+      "word": "longitudinal",
+      "pos": "adj.",
+      "meaning": "经度的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "fe7de143bed18da8200061512cff8ee0b02f31aa19dac8773210eaef6ca413ed",
+      "word": "affirmation",
+      "pos": "n.",
+      "meaning": "肯定",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e8267ad6c2a9ac6c75e3a993af7fa34480d4fe88004e3a7471e03c09eea90fff",
+      "word": "ethnographic",
+      "pos": "adj.",
+      "meaning": "人种志的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "647d5149223a4251e26a2cbd8c142297a9641f11175494d08c075d00c49a1af0",
+      "word": "seductive",
+      "pos": "adj.",
+      "meaning": "诱惑的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "61cb2fa4670cb82cbdb55d856fbcc63c2f9eb238b2a8dea0823c37bd94f3475e",
+      "word": "connotation",
+      "pos": "n.",
+      "meaning": "含蓄",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "8838182459f107ff445ffcc3a5611e7fda3aa56ede5c0d9790883b36eaf53b6f",
+      "word": "householder",
+      "pos": "n.",
+      "meaning": "一家之主",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "01cf18c7ebcd2de7d554d9196fd59329848970c7e52063e08813c2aed6329031",
+      "word": "kinda",
+      "pos": "adv.",
+      "meaning": "有几分",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "3279e624dc418222da8d49d07001e4efdddc54a335a690554228e3519f8d24b1",
+      "word": "millimetre",
+      "pos": "n.",
+      "meaning": "毫米",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "0941b16d3ce4913df7c528a80cf47da86ef960783c4bae4e5201a28c462a4234",
+      "word": "almighty",
+      "pos": "adj.",
+      "meaning": "万能的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "107b40e50238ec62bfcce3fb6e96a330fad3f632bb6279d84c1ac2a7fbef2891",
+      "word": "squire",
+      "pos": "n.",
+      "meaning": "乡绅",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9aacd3bdf7df05576aba8ac9168ff9d793c7863ad198dd0c49d03db81371c3de",
+      "word": "molest",
+      "pos": "v.",
+      "meaning": "妨碍",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "35c36b57fa80b3779844ab07e50384f54a29f3832ac687843fddbbe95742b3d8",
+      "word": "landed",
+      "pos": "adj.",
+      "meaning": "拥有土地的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "91cb8207fff3626ab7ed9b329136e530f4c93d5e4f5db5e8710ebb2a9aea8dec",
+      "word": "subtlety",
+      "pos": "n.",
+      "meaning": "微妙",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c51cb08e8ded02df2002e9f4216749803ceb428cf658d967a3b6b0b77660077d",
+      "word": "insofar",
+      "pos": "adv.",
+      "meaning": "在...的范围",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6b74eb6a269406e3045dd9553a02891c31afaaae736485a1171490d2c2576675",
+      "word": "divisive",
+      "pos": "adj.",
+      "meaning": "区分的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f99eedad912f1dee7b684593725c48fc46b78fe392f82e8dc0bcd74fe45de6e5",
+      "word": "showing",
+      "pos": "n.",
+      "meaning": "显示",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2daf62e867fbba17d175e0c91768a0941273ced2e7f07a16652f9ec76a536d13",
+      "word": "supremacy",
+      "pos": "n.",
+      "meaning": "至高无上",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6ad95fb43858c254c0bee8b34891adbfeb8b26a4950fe038db24c2d09e2920f7",
+      "word": "soundtrack",
+      "pos": "n.",
+      "meaning": "声迹",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "213f6aa8bb1c09e216ad789a7909219f98066c63f58db04dfe4ef10ee9299f4f",
+      "word": "condominium",
+      "pos": "n.",
+      "meaning": "共同统治",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c416347dae9938a3b985eae77e648d67ddde11e36041f40066c492d411521f7f",
+      "word": "nontraditional",
+      "pos": "adj.",
+      "meaning": "不符合传统的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "0f9919f51f642231e03e1e68920cbd7bbfb1ead61d758aa4e617510c74709152",
+      "word": "thee",
+      "pos": "pron.",
+      "meaning": "你",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "77560e71d77880a891feb7adb4640dd5fd56507cc6cb3b5857d5f3698a0f3f7b",
+      "word": "flanders",
+      "pos": "n.",
+      "meaning": "佛兰德斯",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "022bb3e03587b47076ababf4e2c884bd04c8265db11cd52b18f7a2b28fae468d",
+      "word": "downright",
+      "pos": "adj.",
+      "meaning": "明白的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "8909ef1a4a0dd5409fba2d88d4e698d797220a59c241f7a4d1e831e31ca77793",
+      "word": "measured",
+      "pos": "adj.",
+      "meaning": "整齐的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "a15b66e9e68ffd461bf1201592087e851029d5aae5571f857bf97f5e8809fbcf",
+      "word": "messiah",
+      "pos": "n.",
+      "meaning": "弥赛亚",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ddf6b605973a509ed03063b09ca7ad907c153e8e5264ec329df6a5b172b61acc",
+      "word": "menopause",
+      "pos": "n.",
+      "meaning": "绝经期",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2060e6812dc5fd0f14c077afa094d3fbf72f4f71fec1d435fb9bfe447334b32e",
+      "word": "shareholding",
+      "pos": "n.",
+      "meaning": "股权",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c4728100e618b80efeb904db974a0a60936f36a705a5e7df1636dce786d51359",
+      "word": "reformation",
+      "pos": "n.",
+      "meaning": "改革",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "1a1544b318198c84db98f2c3dfa9cea5d972680540c84d706d9454ec772080fe",
+      "word": "boeing",
+      "pos": "n.",
+      "meaning": "波音",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "eadd34b5fb0a09d7ca51c704dba57e38ae95d38971df065676a57a5ecda210d1",
+      "word": "taxable",
+      "pos": "adj.",
+      "meaning": "可征税的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c0fb3190e83abeffdd28477ff38875dcd076df7b5ee4d6ec4ba761c15cb41cc7",
+      "word": "naturalist",
+      "pos": "n.",
+      "meaning": "自然主义者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "1222153bc0e37a6e2bdba31d876077c1ac62630be9a385d888d0e904ad668dbf",
+      "word": "puritan",
+      "pos": "n.",
+      "meaning": "清教徒",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "56599ef681aff30e0c9777c2a52c286c2643f9b6efb4902c57d6dd1b12e60837",
+      "word": "siberia",
+      "pos": "n.",
+      "meaning": "西伯利亚",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "45645d237c65dd05727372c91da4a63dad1762177030aa75955ad0206fdd528c",
+      "word": "pronouncement",
+      "pos": "n.",
+      "meaning": "声明",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9828dd578ca330f2aa27d20cd479fa9c909d7c25c4a11d6525b389c8fdd6ca76",
+      "word": "airy",
+      "pos": "adj.",
+      "meaning": "空气的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "14357e45807e33ef5d8a4a40aad52758ab7771614a2238f205db5b36e0289739",
+      "word": "neurological",
+      "pos": "adj.",
+      "meaning": "神经病学上的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "00e92224ed88f72fad96e10deccc5e49e7fa6d49898991bd2a40d8a3c8482b1e",
+      "word": "primacy",
+      "pos": "n.",
+      "meaning": "第一",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9884aaceed0d8d90fd6ad45af02887edef05359b4a9da1e0d615ce2af2da176f",
+      "word": "chloride",
+      "pos": "n.",
+      "meaning": "氯化物",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "33a62965142ec9143cff94074eae26458230fe6214bb6aff8291002d5999e6df",
+      "word": "theorize",
+      "pos": "v.",
+      "meaning": "建立理论",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c214e369fa71205a6e0d759e737673304a968f6ffc1a04bb419b5c75875b955c",
+      "word": "tertiary",
+      "pos": "adj.",
+      "meaning": "第三的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f9ae9fd706650070b0a5d1619c1397444e6f7ecd47bce8d66e4466ac704e7f7d",
+      "word": "potassium",
+      "pos": "n.",
+      "meaning": "钾",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2b7f2b1febe40816bfab49819b8be4a7b3cb05b99e21fee77f35884bbc04d67a",
+      "word": "overstate",
+      "pos": "v.",
+      "meaning": "夸大的叙述",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c33de36a4e7008e1a36c5fa252443c0afc91ba87f2509f0f3bac95df3a39bad0",
+      "word": "watkins",
+      "pos": "n.",
+      "meaning": "沃特金斯",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f65bc5c52b3cd09b49c33e7214ad1e121eda22792f3a7d12a6df0aa2bca545c1",
+      "word": "lore",
+      "pos": "n.",
+      "meaning": "知识",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "23da80c8ac2c01b70fe499548542971078aac50e1380c8b2efc3f7a8568ce8c6",
+      "word": "czar",
+      "pos": "n.",
+      "meaning": "沙皇",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "c298ec907109b024d344511d38d0e7b59da6d3e914dec1bee0ce3f85bc996ccc",
+      "word": "brigadier",
+      "pos": "n.",
+      "meaning": "陆军准将",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "cb367d21c40d6943d99bac4cec93cf6144a2627f4b57450b0f5023a032405107",
+      "word": "proclamation",
+      "pos": "n.",
+      "meaning": "宣言",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6c2b211bf0725838dca7074b6ec4bfe6002fbc3d8b68c8d46c54d9ac3585275c",
+      "word": "latent",
+      "pos": "adj.",
+      "meaning": "潜伏性的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "dcf78dba47d4dc7f198845cee89f0f8f2d4bc8ed52e5b1f26a21b399639d642c",
+      "word": "veto",
+      "pos": "n.",
+      "meaning": "否决权",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2e279c334ae8bd0dc4af85e2a206bae0e468e94903515d766bb3b7042c1e34ce",
+      "word": "setback",
+      "pos": "n.",
+      "meaning": "挫折",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "493e76ca54c645df734d2014522c6db5201716970571adcf984a52a7eec337c4",
+      "word": "deposition",
+      "pos": "n.",
+      "meaning": "免职",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "3d484905cd14677f8163698a373f892344aa0aa21928c7664d4f222efea6c5e4",
+      "word": "numerical",
+      "pos": "adj.",
+      "meaning": "数字的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "fdf48a5cc6f2af3f8a2d0ab9383ced5ce08c45ece43292db3b653d83807af161",
+      "word": "extraordinarily",
+      "pos": "adv.",
+      "meaning": "非凡",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "48756a6f3b7a21861c90ae6ff7bc5d2abf82ef1c60a7955ce612d4f50764b891",
+      "word": "scripture",
+      "pos": "n.",
+      "meaning": "圣经",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "8749b32e68ec00ce1a3116ea49aeb20753f9131b5c2974934487c31d01649a2d",
+      "word": "invoice",
+      "pos": "n.",
+      "meaning": "发票",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2c648ac1814774adeac21fc5c76f588752a663e7b07f08d6fc86c22947cc72c9",
+      "word": "dispatch",
+      "pos": "v.",
+      "meaning": "派遣",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f6a16b9ca7141dfdee069deb237587c564f0976db5b0eeb720e644428e1eaa01",
+      "word": "vowel",
+      "pos": "n.",
+      "meaning": "元音",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "040932268024bac0c66d530a59e37842c24a3e9b4397d16bcadc5bbce4e241c8",
+      "word": "flatten",
+      "pos": "v.",
+      "meaning": "使...不活跃",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f14b4904312a512546912ca2525dd6cf199ba132f6a4d006dea991a50910135e",
+      "word": "impair",
+      "pos": "v.",
+      "meaning": "损害",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "69a52a25b7e3c9c368ae33b1af1bfa103433ebd3e5160a7a5ec9b14d1c4560f7",
+      "word": "intrinsic",
+      "pos": "adj.",
+      "meaning": "本质的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "98fd09d60f3b49f1b558ee0d998d7316fcc6afadabb05daf15b798d9659d262a",
+      "word": "timely",
+      "pos": "adj.",
+      "meaning": "及时的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "51806ddd7ae717d4f96a0be8a5f6223fd4ba876c1dd49faa475d90d9f8db05a2",
+      "word": "doom",
+      "pos": "n.",
+      "meaning": "厄运",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e0755c84b7d1859a7466f6cef614307c639b4400acb51d7410553f6150c2daed",
+      "word": "persistence",
+      "pos": "n.",
+      "meaning": "固执",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d0f79d85cfe0d00cf7f2df64c1b30b6916a73a7334d9e1e1ab4bf976f91560b4",
+      "word": "disregard",
+      "pos": "n.",
+      "meaning": "忽视",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "70a009c3a5b6ab2496fa8e401c3d18f63272d5a8262cb30cf5cd98d19d495937",
+      "word": "mock",
+      "pos": "n.",
+      "meaning": "嘲笑",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "386c72e3bf767f7a8125a72466a45ac32099f81c7cba23b43f0eac5dce927ba4",
+      "word": "avert",
+      "pos": "v.",
+      "meaning": "转开",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f62fa071c2e4412ecf3d5b5ac448360dde01edf044ab7d3ee7332163dcbcd791",
+      "word": "novelty",
+      "pos": "n.",
+      "meaning": "新奇",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ae97e1440699954f6ebb0dc4d0610388d6d72669d5832c4e0bafe09208a83549",
+      "word": "vicinity",
+      "pos": "n.",
+      "meaning": "附近",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f34eb8304393c694556cb0a6f2d970577923f2b39c1cab5d729f0e0b7bdd6cf6",
+      "word": "menace",
+      "pos": "n.",
+      "meaning": "威胁",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "357e152ef60a06328d8d2eb867bdc1c69a3b28a55d9542b0b1c712c1885f0116",
+      "word": "ruthless",
+      "pos": "adj.",
+      "meaning": "无情的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6a47a8590b217ed9678035d363a6ff4bd4f5d7ab6aa5937cc3f5ce7bcc0bcd54",
+      "word": "mastery",
+      "pos": "n.",
+      "meaning": "征服",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9c58124db63af9d5a0f8ee86ca2c9c965c13285393808bd7ee930a4e8040a3ea",
+      "word": "commend",
+      "pos": "v.",
+      "meaning": "嘉奖",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e3cb50a38602e0a56e3459faa2779e2579a23ec4630f59cc38a31e97b1fa3097",
+      "word": "vigour",
+      "pos": "n.",
+      "meaning": "精力",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "720d05e2eec9a2007e4d521a75049e744944f95d17c3e2a5f941392174b1110e",
+      "word": "persuasion",
+      "pos": "n.",
+      "meaning": "说服",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "1170453c840fafb658d92dfbba72c51708d90c69ee8d250239f0844113b277e7",
+      "word": "beware",
+      "pos": "v.",
+      "meaning": "小心",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "cfd2beeb34cfd2e18147250a3e6e0328c752f5bcb2ae589b51c4b292dc4ef6c2",
+      "word": "peril",
+      "pos": "n.",
+      "meaning": "危险",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "5bf5af08d178f42f4557f865f549bf8f519a3eef1b95315ec447d89b3973cf76",
+      "word": "bankrupt",
+      "pos": "n.",
+      "meaning": "破产者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d43aae94004b59b2fd8ded4b338fa2a6f9fe9f9717945cfb462e41f6d3685044",
+      "word": "patriotic",
+      "pos": "adj.",
+      "meaning": "爱国的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "15d8f9f743051c8580f597667701edf644f9cb4a0b898735bf13a41a6d3b4964",
+      "word": "genetics",
+      "pos": "n.",
+      "meaning": "遗传学",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "224566442cedddb4307677f83ebf9a010706c491bc260c7377dbc18f2f206c7d",
+      "word": "payoff",
+      "pos": "n.",
+      "meaning": "发工资",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ecc3b31e6082cce7955ee429d12a0003405357b43d78260340b98ddd7553ec18",
+      "word": "eccentric",
+      "pos": "n.",
+      "meaning": "怪人",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "df17a367d3e38f83be33bfda038c9550706f630b39819eedcc547e9267fa20e4",
+      "word": "humiliation",
+      "pos": "n.",
+      "meaning": "耻辱",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "3d706a38f0c347f0a5c988717a6b66313bf78ddd8b5cc36155444eeee458c9d1",
+      "word": "obedience",
+      "pos": "n.",
+      "meaning": "服从",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "685603cde0cf2a1eee513cf1fc2cf36acefa2ede99b16b8b350ec66b63380291",
+      "word": "periodic",
+      "pos": "adj.",
+      "meaning": "周期的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "1b6dbfd6b320b87eda34655b891a4c67cf9496a49decd17dce6427dd47269712",
+      "word": "literal",
+      "pos": "adj.",
+      "meaning": "逐字的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2e84695e664b2d02a64ed5fe43a75c2d23f05e5f8bad7ddc1227d3219f622c10",
+      "word": "infinitely",
+      "pos": "adv.",
+      "meaning": "无限地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6e1c08ee3d0b1488ac747325c11726b109bd438919c9b0a260a1bc5594cbc2f9",
+      "word": "discern",
+      "pos": "v.",
+      "meaning": "辨别",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "a875f4e20b408bd66cfd6b474ecbec0417fe607aa68bcdcd95ac9d4ce1719e70",
+      "word": "unpaid",
+      "pos": "adj.",
+      "meaning": "未付款的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9cf853f88e32c4e2848c2049510b5acfdb246d612ae641aaa5367459ff1db934",
+      "word": "dismay",
+      "pos": "n.",
+      "meaning": "沮丧",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "8b3638a4f3456171041839088c2b91fe330a6820e5e20b316bad0d1ad65f1b44",
+      "word": "endurance",
+      "pos": "n.",
+      "meaning": "忍耐",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f72e3b294f215afed208f9faedcd5362e03d8b07838dfb124007ed871f527339",
+      "word": "dissatisfaction",
+      "pos": "n.",
+      "meaning": "不满",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "aeaec4396e918c7dceca9c0fc3fbf9e4058e2ff01a5987aaf0abd437037ee94c",
+      "word": "winding",
+      "pos": "n.",
+      "meaning": "绕",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "33b66753cd95d9259329841764201a45a06d701a03c9608638b9a0372877ac3a",
+      "word": "degradation",
+      "pos": "n.",
+      "meaning": "降格",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "a48bd74b3db055f5e51c5ab7e6cddf33d6ca9bb1ac33132ef2019259fc9d376b",
+      "word": "handbook",
+      "pos": "n.",
+      "meaning": "手册",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "daac5d0b98a4540d65c59f78e1ad78c2dfe2fa2ce59dd2697eecf3b9da3f36a6",
+      "word": "repertoire",
+      "pos": "n.",
+      "meaning": "全部剧目",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2373737331884f043e9e88b58a2b209ecee1a93ca689eeb85d098362c7a9b6d9",
+      "word": "wretched",
+      "pos": "adj.",
+      "meaning": "可怜的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "2379f6c7645a2a98f395e3f69d3615286c4c368ad9043b79f6871ed0ba713e30",
+      "word": "uranium",
+      "pos": "n.",
+      "meaning": "铀",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "78fa3054ccbc2e11c44c7a390a17ee84b2339c78aea863c6f5c5e3226d197484",
+      "word": "layoff",
+      "pos": "n.",
+      "meaning": "临时解雇",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e7f0539a067cb1bd1e095a7d18488c74dad9a64f1ebdfc49b201d97843a556bb",
+      "word": "marvel",
+      "pos": "n.",
+      "meaning": "奇异事物",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "b298f776a40db655063ca9d4af4f83b223046e620c70836ac95e77862a8c9c7b",
+      "word": "undesirable",
+      "pos": "adj.",
+      "meaning": "不受欢迎的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "db35f60cbb2e10b974a8be28d1958d322d894ede84758fce6e37ef48dd11213e",
+      "word": "temperament",
+      "pos": "n.",
+      "meaning": "气质",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "6f0fd63528d07d13c705901fe8e6a0528541158480b1d32376f320b6b55b4385",
+      "word": "nickel",
+      "pos": "n.",
+      "meaning": "镍",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ad25faf19b8c58309d2d16e0472d4043c9629766b8bc6894299d46f8a5c0d48b",
+      "word": "universally",
+      "pos": "adv.",
+      "meaning": "宇宙",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ba4dfea9183ee42cad6c399b2322a1ff42207e351ef4cfada6acb6d3c70b340f",
+      "word": "overt",
+      "pos": "adj.",
+      "meaning": "明显的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "91d7808bb04b7fa1817b47d501eb7484f9c7f9c8f939943d10dc5a3879a41545",
+      "word": "simulate",
+      "pos": "v.",
+      "meaning": "模拟",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f6897a9cf0713243921f2980129949ccd3798c8189d18c0a50c030f56e9aba6d",
+      "word": "optimum",
+      "pos": "n.",
+      "meaning": "最适条件",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "046548cc1e6b4cab64c9aa1bc74075fd109c2fd61805784fe54ff83e3c0a3d8b",
+      "word": "intrigue",
+      "pos": "n.",
+      "meaning": "阴谋",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "38ba7df9cbafe3c9f37c188549a3b3b8b972400affeee23155c33bb242231ae0",
+      "word": "intuition",
+      "pos": "n.",
+      "meaning": "直觉",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "23954a10bcfa2e1f9b2ceebe8fcfbdcb5bb1c4f259d1267184318baa1e0ee699",
+      "word": "astonishment",
+      "pos": "n.",
+      "meaning": "惊异",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "9973409cdc22af13c48fc9dea89974073b24f34e65565e4a2c99d1a543f1ed09",
+      "word": "catalyst",
+      "pos": "n.",
+      "meaning": "触媒",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "eab016519b4f69006c7c3515cc6d0cfaa051ba7dd65b0f54977d5c767736e5bf",
+      "word": "chronicle",
+      "pos": "n.",
+      "meaning": "年代记",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "f801f4e44b08b1a7e00382a2905ee0debbd874e80d1a7548aa1307c1d29566f1",
+      "word": "grease",
+      "pos": "n.",
+      "meaning": "脂肪",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "0fd0d6c4a60979e5f72adea040503d6c3e52e3c966485264318603d91881c2e9",
+      "word": "cutter",
+      "pos": "n.",
+      "meaning": "裁剪者",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "0301cc2087cd2a31cfdec4451c379a41d4664e9872bcc99a75d205b6d9f4de1d",
+      "word": "resonance",
+      "pos": "n.",
+      "meaning": "共鸣",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "5edbd04435622ca2a781d053b1335f54c673fdf80d246b4fff8eb5e19053f14b",
+      "word": "deduct",
+      "pos": "v.",
+      "meaning": "扣除",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "3589ea75b001d2ef7176774584147def8334e5402ddc9a4aa1b9842b755bce2d",
+      "word": "instinctively",
+      "pos": "adv.",
+      "meaning": "本能地",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "1e0045f7923ca5075c4e2ab66b7e62b8eb17595e8382bc4fb86905a7583eed30",
+      "word": "jeopardize",
+      "pos": "v.",
+      "meaning": "危害",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d311a1d336996e908d82543481d4e30324618cad3f7f46b0b6aa103ee09bb9bf",
+      "word": "spinal",
+      "pos": "adj.",
+      "meaning": "针的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d3c35acb394c11ec6f40fb3b61f995387844f6316f0ec4db4567441560d76d38",
+      "word": "invalid",
+      "pos": "n.",
+      "meaning": "病人",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "d586fdbe4a6189cdec391c883df78f7513e3c8d57d31b9c1c4bfc2cd376ad4b5",
+      "word": "heighten",
+      "pos": "v.",
+      "meaning": "增高",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "7cd6322f361a55834ce9f1ba8f0bb19cf495bba794d6def8563cd9b6555689c9",
+      "word": "latitude",
+      "pos": "n.",
+      "meaning": "纬度",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "ba82210022d85d193983406db575b3c71cb4c3b4c7e937a5239475cc6e4d4895",
+      "word": "maritime",
+      "pos": "adj.",
+      "meaning": "海的",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    },
+    {
+      "senseId": "e4fe0162462d5259ea649b37604b2510b6509dc3acfc6752bae8e1c97e725edd",
+      "word": "yearn",
+      "pos": "v.",
+      "meaning": "渴望",
+      "status": "pending_sense_review",
+      "reason": "当前词性或中文义项需确认，或无字场景不能可靠区分；保留复核且不计ready。"
+    }
+  ],
+  "updatedAt": "2026-12-04T23:19:24.787066+00:00"
+}
